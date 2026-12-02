@@ -1,0 +1,98 @@
+[
+  {
+    "turn": 1,
+    "speaker": "borja",
+    "think": "Mierda, ya me han pillado follando con su madre.",
+    "json": {
+      "action": "look_at_camera",
+      "target": "tv",
+      "emotion": "annoyed",
+      "speech": "¡Coño! ¡Ya está aquí!"
+    },
+    "latency_s": 1.55
+  },
+  {
+    "turn": 2,
+    "speaker": "joseba",
+    "think": "Lo único que veo es un problema más grande.",
+    "json": {
+      "action": "sit",
+      "target": "borja",
+      "emotion": "deadpan",
+      "speech": "Pues mira, ¿qué pasa? Yo me quedo aquí esperando a que se vaya."
+    },
+    "latency_s": 1.79
+  },
+  {
+    "turn": 3,
+    "speaker": "borja",
+    "think": "Tengo que hacer algo antes de que se vaya toda la electricidad del mundo.",
+    "json": {
+      "action": "check_phone",
+      "target": "nevera",
+      "emotion": "nervous",
+      "speech": "¿Y qué hago yo ahora?"
+    },
+    "latency_s": 1.65
+  },
+  {
+    "turn": 4,
+    "speaker": "joseba",
+    "think": "Lo único que veo es cómo se empieza a liar. No le doy opciones, solo le echo agua encima.",
+    "json": {
+      "action": "read",
+      "target": "phone",
+      "emotion": "annoyed",
+      "speech": "Tú te vas al coche, pero no te olvides de meter algo en el portavas."
+    },
+    "latency_s": 2.23
+  },
+  {
+    "turn": 5,
+    "speaker": "borja",
+    "think": "Sigue sin entender nada, pero tampoco quiere hacerse pasar por tonto.",
+    "json": {
+      "action": "read",
+      "target": "movil",
+      "emotion": "confused",
+      "speech": "¿Qué coña es esto?"
+    },
+    "latency_s": 1.54
+  },
+  {
+    "turn": 6,
+    "speaker": "joseba",
+    "think": "Se lo voy a decir directamente porque no vale la pena ocultarlo.",
+    "json": {
+      "action": "read",
+      "target": "phone",
+      "emotion": "tired",
+      "speech": "Es esta multa de 200 euros a nombre tuyo por exceder la velocidad máxima permitida."
+    },
+    "latency_s": 1.98
+  },
+  {
+    "turn": 7,
+    "speaker": "borja",
+    "think": "¿Y quién me dice que no me hubiera metido a mí?",
+    "json": {
+      "action": "read",
+      "target": "movil",
+      "emotion": "defensive",
+      "speech": "Pero si he estado en el colegio, joder."
+    },
+    "latency_s": 1.7
+  },
+  {
+    "turn": 8,
+    "speaker": "joseba",
+    "think": "No le creo ni un pelo, sabe que se lo inventó. Le pongo la guinda al pastel, le da vueltas hasta que se raja.",
+    "json": {
+      "action": "read",
+      "target": "phone",
+      "emotion": "smug",
+      "speech": "Vamos a ver, Borja, si has estado en el colegio, menos te habrás llevado."
+    },
+    "latency_s": 2.49
+  }
+]

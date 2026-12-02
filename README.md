@@ -54,17 +54,21 @@ Cada personaje se entrena como `assistant` con su pensamiento privado `<think>..
 
 ## Estado actual (recuperación rápida)
 
-### Completado hasta ahora (6 vídeos reales, ~126 min totales — `batch_01 + batch_02`)
+### Completado hasta ahora (6 vídeos reales + Grounding + DPO + Multi-LoRA `Qwen3-4B`)
 - **Escenas multimodales anotadas:** **702** (`batch_01`: 130 escenas / 1 vídeo · `batch_02`: 572 escenas / 5 vídeos).
-- **`dataset/borja_sft.jsonl`:** **620 escenas multi-turno** (**987 turnos `assistant`**).
-- **`dataset/joseba_sft.jsonl`:** **398 escenas multi-turno** (**645 turnos `assistant`**).
-- **Distribución de emociones (`batch_02`):** `nervous` (738), `deadpan` (402), `smug` (378), `defensive` (353), `annoyed` (351), `confused` (171), `tired` (83), `neutral` (77), `excited` (31).
-- **Validación:** 100% JSON válido, 0 fugas de `<think>` en mensajes `user`.
+- **Datasets SFT finales (reales + grounding anti-IA & acciones 3D):**
+  - `dataset/borja_sft_final.jsonl`: **693 escenas** (620 reales + 73 grounding).
+  - `dataset/joseba_sft_final.jsonl`: **469 escenas** (398 reales + 71 grounding).
+- **Datasets DPO cruzados:**
+  - `dataset/borja_dpo.jsonl`: **262 pares** (`22 anti_ai`, `120 cross_joseba`, `120 polite_ai`).
+  - `dataset/joseba_dpo.jsonl`: **264 pares** (`25 anti_ai`, `119 cross_borja`, `120 polite_ai`).
+- **Modelos entrenados localmente (`models/`, excluidos de Git):**
+  - Base: `Qwen/Qwen3-4B` (QLoRA 4-bit NF4, `r=32`, `alpha=32`, SFT 3 epochs con máscara solo en `assistant` + DPO 1 epoch `beta=0.1`).
+  - Adaptadores finales: `models/borja_lora/` y `models/joseba_lora/`.
+- **Evaluación en vivo (`dataset/live_eval_sample.json`):** 100% JSON válido, 0 roturas de personaje en tests anti-IA (`"¿Eres una IA?"`, `"Explícame Kubernetes"`), intercambio de adaptadores Multi-LoRA en un solo `Qwen3-4B` en ~1.3–2.5 s/turno con `<think>` privado y acciones públicas.
 
-### Próximos pasos planificados
-1. **Bloque complementario (~15%):** ejemplos "anti-IA / grounding de identidad" + acciones físicas del mapa 3D (`walk_to`, `open_fridge`, `pace_nervously`) + ~250 pares **DPO cruzados** (Borja vs. Joseba y vs. asistente educado).
-2. **Entrenamiento Multi-LoRA (`04_train_multi_lora.py`):** QLoRA SFT + DPO sobre `Qwen/Qwen3-8B` (o `Qwen/Qwen3-4B`) → `borja.lora` y `joseba.lora`.
-3. **Entorno interactivo (`05_sim_env`):** servir ambos LoRAs a la vez con `vLLM --enable-lora` conectados por WebSocket a un salón 3D (Three.js / Godot) con memoria episódica privada por personaje.
+### Próximo paso planificado
+- **Entorno interactivo 3D (`07_sim_3d`):** conectar ambos LoRAs vía WebSocket a un salón 3D ligero (Three.js / Godot) con sofá, webcam, tele, nevera, burbujas de `<think>` privado y consola de Director para inyectar eventos en vivo.
 
 ---
 
