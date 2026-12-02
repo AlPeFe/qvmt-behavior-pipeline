@@ -1,0 +1,76 @@
+{
+  "SPEAKER_00": {
+    "count": 524,
+    "duration_sec": 1025.7,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_00.jpg",
+    "samples": [
+      {
+        "start": 0.0,
+        "sim": 0.909,
+        "text": "¡Vamos!"
+      },
+      {
+        "start": 285.9,
+        "sim": 0.946,
+        "text": "Por eso hace siete que no leo un periódico Porque es que es abrirlo Y no lees más que tonterías Pues no sé, Borja, dirás tú lo que quieras Pero a mí esto de la hora del planeta me parece que está bastante bien Yo sé,"
+      },
+      {
+        "start": 533.06,
+        "sim": 0.898,
+        "text": "Estás engañando otra vez."
+      },
+      {
+        "start": 821.54,
+        "sim": 0.937,
+        "text": "Esta es la única manera que se me ha ocurrido para que tú y yo cenemos alguna vez juntos."
+      },
+      {
+        "start": 1045.98,
+        "sim": 0.872,
+        "text": "Así también me pongo yo cachas."
+      },
+      {
+        "start": 1295.74,
+        "sim": 0.758,
+        "text": "Trae un zapato, trae un zapato que lo remato."
+      }
+    ]
+  },
+  "SPEAKER_01": {
+    "count": 82,
+    "duration_sec": 126.4,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_01.jpg",
+    "samples": [
+      {
+        "start": 157.0,
+        "sim": 0.813,
+        "text": "Pues ni pa' ti, ni pa' mí."
+      },
+      {
+        "start": 410.9,
+        "sim": 0.973,
+        "text": "Lo único, Borja, no he leído por ninguna parte que hoy también se hiciera a la hora del planeta."
+      },
+      {
+        "start": 495.2,
+        "sim": 0.956,
+        "text": "Y así antes puedo hacer la hora del planeta contigo."
+      },
+      {
+        "start": 589.3,
+        "sim": 0.958,
+        "text": "Me lo podías haber dicho desde el principio."
+      },
+      {
+        "start": 1167.64,
+        "sim": 0.912,
+        "text": "Qué ilusión me ha hecho lo del calendario."
+      },
+      {
+        "start": 1284.16,
+        "sim": 0.963,
+        "text": "Que hayas hecho esto por el águila de Basauri, no sabes lo importante que es para mí."
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Videos, extracted audio/frames & binary embeddings/weights
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+*.wav
+*.mp3
+*.flac
+work/audio/
+work/frames/
+work/speakers/
+work/*.npz
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
