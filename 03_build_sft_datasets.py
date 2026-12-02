@@ -95,9 +95,24 @@ def normalize_objects(objs, loc):
 
 
 def compute_refined_voice_hints(segs, embs):
+    # Identify female/Veronica cluster dynamically: cluster with highest fraction of frames showing Veronica
+    clusters = sorted({s["cluster"] for s in segs if s["cluster"] != "SPEAKER_OTHER"})
+    veronica_cluster = None
+    best_v_rate = 0.0
+    for cl in clusters:
+        c_segs = [s for s in segs if s["cluster"] == cl]
+        if len(c_segs) < 10:
+            continue
+        v_rate = sum("Veronica" in s["visual"]["characters"] and "Joseba" not in s["visual"]["characters"] for s in c_segs) / len(c_segs)
+        b_mentions = sum("borja" in s["text"].lower() for s in c_segs) / len(c_segs)
+        score = v_rate + 0.5 * b_mentions
+        if v_rate > 0.35 and score > best_v_rate:
+            best_v_rate = score
+            veronica_cluster = cl
+
     borja_idx = [
         i for i, s in enumerate(segs)
-        if (s["end"] - s["start"]) >= 1.0 and s["cluster"] != "SPEAKER_01" and (
+        if (s["end"] - s["start"]) >= 1.0 and s["cluster"] != veronica_cluster and (
             (s["visual"]["location"] == "habitacion" and s["visual"]["characters"] == ["Borja"])
             or ("joseba" in s["text"].lower() and "borja" not in s["text"].lower())
         )
@@ -105,33 +120,39 @@ def compute_refined_voice_hints(segs, embs):
     joseba_idx = [
         i for i, s in enumerate(segs)
         if 0.8 <= (s["end"] - s["start"]) <= 5.0
-        and s["cluster"] != "SPEAKER_01"
+        and s["cluster"] != veronica_cluster
         and s["visual"]["location"] != "habitacion"
         and "borja" in s["text"].lower()
         and "joseba" not in s["text"].lower()
     ]
     fem_idx = [
         i for i, s in enumerate(segs)
-        if (s["end"] - s["start"]) >= 1.0 and s["cluster"] == "SPEAKER_01" and s.get("speaker_sim", 0) >= 0.85
+        if veronica_cluster is not None
+        and (s["end"] - s["start"]) >= 1.0
+        and s["cluster"] == veronica_cluster
+        and s.get("speaker_sim", 0) >= 0.80
     ]
 
-    print(f"Refined voice anchors: Borja={len(borja_idx)}, Joseba={len(joseba_idx)}, Veronica={len(fem_idx)}", flush=True)
-    c_b = embs[borja_idx].mean(0); c_b /= (np.linalg.norm(c_b) + 1e-8)
-    c_j = embs[joseba_idx].mean(0); c_j /= (np.linalg.norm(c_j) + 1e-8)
-    c_v = embs[fem_idx].mean(0); c_v /= (np.linalg.norm(c_v) + 1e-8)
+    print(f"Refined voice anchors: Borja={len(borja_idx)}, Joseba={len(joseba_idx)}, Veronica={len(fem_idx)} (cluster={veronica_cluster})", flush=True)
+    c_b = embs[borja_idx].mean(0) if borja_idx else np.zeros(embs.shape[1], dtype=np.float32)
+    c_b /= (np.linalg.norm(c_b) + 1e-8)
+    c_j = embs[joseba_idx].mean(0) if joseba_idx else np.zeros(embs.shape[1], dtype=np.float32)
+    c_j /= (np.linalg.norm(c_j) + 1e-8)
+    c_v = embs[fem_idx].mean(0) if fem_idx else np.zeros(embs.shape[1], dtype=np.float32)
+    c_v /= (np.linalg.norm(c_v) + 1e-8)
 
     for i, s in enumerate(segs):
         sb = float(embs[i] @ c_b)
         sj = float(embs[i] @ c_j)
-        sv = float(embs[i] @ c_v)
+        sv = float(embs[i] @ c_v) if fem_idx else 0.0
         diff = sj - sb
-        if s["cluster"] == "SPEAKER_01" and sv >= 0.78:
+        if veronica_cluster is not None and s["cluster"] == veronica_cluster and sv >= 0.78:
             hint = "Veronica"
         elif s["visual"]["location"] == "habitacion" and s["visual"]["characters"] == ["Borja"]:
             hint = "Borja (solo webcam)"
-        elif diff >= 0.025:
+        elif joseba_idx and diff >= 0.025:
             hint = f"Joseba (+{diff:.2f})"
-        elif diff <= -0.015:
+        elif joseba_idx and diff <= -0.015:
             hint = f"Borja (+{-diff:.2f})"
         else:
             hint = "Borja/Joseba?"

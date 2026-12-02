@@ -54,18 +54,17 @@ Cada personaje se entrena como `assistant` con su pensamiento privado `<think>..
 
 ## Estado actual (recuperación rápida)
 
-### Completado hasta ahora (1 vídeo piloto de 21.6 min)
-- **Intervenciones transcritas:** 611 (394 fotogramas clave anotados con VLM → 130 escenas).
-- **`dataset/borja_sft.jsonl`:** **115 escenas multi-turno** (**181 turnos `assistant`**).
-- **`dataset/joseba_sft.jsonl`:** **68 escenas multi-turno** (**115 turnos `assistant`**).
-- **Distribución de emociones:** `nervous` (175), `deadpan` (99), `smug` (81), `defensive` (71), `annoyed` (68), `confused` (40), `neutral` (18), `tired` (10), `excited` (9).
+### Completado hasta ahora (6 vídeos reales, ~126 min totales — `batch_01 + batch_02`)
+- **Escenas multimodales anotadas:** **702** (`batch_01`: 130 escenas / 1 vídeo · `batch_02`: 572 escenas / 5 vídeos).
+- **`dataset/borja_sft.jsonl`:** **620 escenas multi-turno** (**987 turnos `assistant`**).
+- **`dataset/joseba_sft.jsonl`:** **398 escenas multi-turno** (**645 turnos `assistant`**).
+- **Distribución de emociones (`batch_02`):** `nervous` (738), `deadpan` (402), `smug` (378), `defensive` (353), `annoyed` (351), `confused` (171), `tired` (83), `neutral` (77), `excited` (31).
 - **Validación:** 100% JSON válido, 0 fugas de `<think>` en mensajes `user`.
 
 ### Próximos pasos planificados
-1. **Escalar dataset (~5 vídeos más, ~2 h totales):** objetivo ~650–700 escenas de Borja (~1.100 turnos) y ~400 de Joseba (~700 turnos). *(Conviene hacer los scripts incrementales vídeo a vídeo antes de lanzar el lote grande).*
-2. **Bloque complementario (~15%):** ejemplos "anti-IA / grounding de identidad" + acciones físicas del mapa 3D (`walk_to`, `open_fridge`, `pace_nervously`) + ~250 pares **DPO cruzados** (Borja vs. Joseba y vs. asistente educado).
-3. **Entrenamiento Multi-LoRA (`04_train_multi_lora.py`):** QLoRA SFT + DPO sobre `Qwen/Qwen3-4B` → `borja.lora` y `joseba.lora`.
-4. **Entorno interactivo (`05_sim_env`):** servir ambos LoRAs a la vez con `vLLM --enable-lora` conectados por WebSocket a un salón 3D (Three.js / Godot) con memoria episódica privada por personaje.
+1. **Bloque complementario (~15%):** ejemplos "anti-IA / grounding de identidad" + acciones físicas del mapa 3D (`walk_to`, `open_fridge`, `pace_nervously`) + ~250 pares **DPO cruzados** (Borja vs. Joseba y vs. asistente educado).
+2. **Entrenamiento Multi-LoRA (`04_train_multi_lora.py`):** QLoRA SFT + DPO sobre `Qwen/Qwen3-8B` (o `Qwen/Qwen3-4B`) → `borja.lora` y `joseba.lora`.
+3. **Entorno interactivo (`05_sim_env`):** servir ambos LoRAs a la vez con `vLLM --enable-lora` conectados por WebSocket a un salón 3D (Three.js / Godot) con memoria episódica privada por personaje.
 
 ---
 

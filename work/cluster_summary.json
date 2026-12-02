@@ -1,75 +1,297 @@
 {
   "SPEAKER_00": {
-    "count": 524,
-    "duration_sec": 1025.7,
+    "count": 2024,
+    "duration_sec": 4064.1,
     "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_00.jpg",
     "samples": [
       {
-        "start": 0.0,
-        "sim": 0.909,
-        "text": "¡Vamos!"
+        "start": 13.2,
+        "sim": 0.954,
+        "text": "Ya está bien de tanto consumir por consumir, señores."
       },
       {
-        "start": 285.9,
-        "sim": 0.946,
-        "text": "Por eso hace siete que no leo un periódico Porque es que es abrirlo Y no lees más que tonterías Pues no sé, Borja, dirás tú lo que quieras Pero a mí esto de la hora del planeta me parece que está bastante bien Yo sé,"
+        "start": 1158.58,
+        "sim": 0.936,
+        "text": "Me los paso en el lupos todo el día."
       },
       {
-        "start": 533.06,
-        "sim": 0.898,
-        "text": "Estás engañando otra vez."
+        "start": 1158.38,
+        "sim": 0.863,
+        "text": "Ah, y no pillas nada, ¿no?"
       },
       {
-        "start": 821.54,
-        "sim": 0.937,
-        "text": "Esta es la única manera que se me ha ocurrido para que tú y yo cenemos alguna vez juntos."
+        "start": 1168.76,
+        "sim": 0.953,
+        "text": "Bueno, pues otra chica de producción"
       },
       {
-        "start": 1045.98,
-        "sim": 0.872,
-        "text": "Así también me pongo yo cachas."
+        "start": 1073.46,
+        "sim": 0.923,
+        "text": "No tengo ni idea, es la primera vez que lo veo."
       },
       {
-        "start": 1295.74,
-        "sim": 0.758,
-        "text": "Trae un zapato, trae un zapato que lo remato."
+        "start": 1227.3,
+        "sim": 0.893,
+        "text": "Voy a hablar con Rubén, que tengo una cosa que..."
       }
     ]
   },
   "SPEAKER_01": {
-    "count": 82,
-    "duration_sec": 126.4,
+    "count": 233,
+    "duration_sec": 449.3,
     "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_01.jpg",
     "samples": [
       {
-        "start": 157.0,
-        "sim": 0.813,
-        "text": "Pues ni pa' ti, ni pa' mí."
+        "start": 173.34,
+        "sim": 0.915,
+        "text": "Bésela, bésela, hombre, tranquilamente."
       },
       {
-        "start": 410.9,
-        "sim": 0.973,
-        "text": "Lo único, Borja, no he leído por ninguna parte que hoy también se hiciera a la hora del planeta."
+        "start": 422.32,
+        "sim": 0.952,
+        "text": "Borja es diferente, por eso me gusta."
       },
       {
-        "start": 495.2,
-        "sim": 0.956,
-        "text": "Y así antes puedo hacer la hora del planeta contigo."
+        "start": 717.34,
+        "sim": 0.967,
+        "text": "Papá, ¿nos dejas solos un momento?"
       },
       {
-        "start": 589.3,
-        "sim": 0.958,
-        "text": "Me lo podías haber dicho desde el principio."
+        "start": 1273.94,
+        "sim": 0.951,
+        "text": "Por eso estamos haciendo este reportaje."
       },
       {
-        "start": 1167.64,
-        "sim": 0.912,
-        "text": "Qué ilusión me ha hecho lo del calendario."
+        "start": 76.72,
+        "sim": 0.951,
+        "text": "Pues tenemos pensado salir en plan a lo loco."
       },
       {
-        "start": 1284.16,
-        "sim": 0.963,
-        "text": "Que hayas hecho esto por el águila de Basauri, no sabes lo importante que es para mí."
+        "start": 1096.98,
+        "sim": 0.852,
+        "text": "Venga, pruébalas."
+      }
+    ]
+  },
+  "SPEAKER_02": {
+    "count": 192,
+    "duration_sec": 222.6,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_02.jpg",
+    "samples": [
+      {
+        "start": 64.62,
+        "sim": 0.906,
+        "text": "No, a ver, eso no es verdad."
+      },
+      {
+        "start": 100.62,
+        "sim": 0.872,
+        "text": "Menos mal, menos mal."
+      },
+      {
+        "start": 183.1,
+        "sim": 0.904,
+        "text": "Una pena, porque se habría muerto de la risa conmigo."
+      },
+      {
+        "start": 71.58,
+        "sim": 0.868,
+        "text": "¡Qué loco está!"
+      },
+      {
+        "start": 408.44,
+        "sim": 0.876,
+        "text": "No me lo puedo creer."
+      },
+      {
+        "start": 1156.12,
+        "sim": 0.925,
+        "text": "Que te están engañando, Joseba."
+      }
+    ]
+  },
+  "SPEAKER_03": {
+    "count": 88,
+    "duration_sec": 88.1,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_03.jpg",
+    "samples": [
+      {
+        "start": 240.28,
+        "sim": 0.799,
+        "text": "¡Nuestro vídeo de bodas!"
+      },
+      {
+        "start": 575.02,
+        "sim": 0.871,
+        "text": "Pues, ¿qué hago aquí?"
+      },
+      {
+        "start": 549.84,
+        "sim": 0.867,
+        "text": "En quien tengo que pensar es en ella."
+      },
+      {
+        "start": 106.8,
+        "sim": 0.895,
+        "text": "¡Joder, enhorabuena, Xavi!"
+      },
+      {
+        "start": 295.8,
+        "sim": 0.874,
+        "text": "Aquí no me va a llamar radio, ¿verdad?"
+      },
+      {
+        "start": 1056.88,
+        "sim": 0.882,
+        "text": "Sí, mira, mira, mira el mensaje."
+      }
+    ]
+  },
+  "SPEAKER_04": {
+    "count": 33,
+    "duration_sec": 166.2,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_04.jpg",
+    "samples": [
+      {
+        "start": 0.0,
+        "sim": 0.966,
+        "text": "¡Música!"
+      },
+      {
+        "start": 0.0,
+        "sim": 0.969,
+        "text": "¡Bua!"
+      },
+      {
+        "start": 99.6,
+        "sim": 0.901,
+        "text": "Sí, sí, ahí, ahí."
+      },
+      {
+        "start": 0.0,
+        "sim": 0.951,
+        "text": "Música Desde que un día Xavi dijo que le gustaba como olía el pegamento de cola,"
+      },
+      {
+        "start": 1144.34,
+        "sim": 0.878,
+        "text": "Quiero morir abrazado a mi mejor amigo, Borja."
+      },
+      {
+        "start": 1102.0,
+        "sim": 0.818,
+        "text": "¿Qué te pasa, tío?"
+      }
+    ]
+  },
+  "SPEAKER_05": {
+    "count": 39,
+    "duration_sec": 58.2,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_05.jpg",
+    "samples": [
+      {
+        "start": 714.16,
+        "sim": 0.848,
+        "text": "¿Qué pasa?"
+      },
+      {
+        "start": 1073.72,
+        "sim": 0.862,
+        "text": "Y encima me pica, me pica..."
+      },
+      {
+        "start": 440.56,
+        "sim": 0.833,
+        "text": "Pues no, no, claro que no."
+      },
+      {
+        "start": 38.66,
+        "sim": 0.866,
+        "text": "¡Toma, toma, toma!"
+      },
+      {
+        "start": 743.58,
+        "sim": 0.93,
+        "text": "Flipa, flipa."
+      },
+      {
+        "start": 448.1,
+        "sim": 0.767,
+        "text": "¡Bravo!"
+      }
+    ]
+  },
+  "SPEAKER_06": {
+    "count": 43,
+    "duration_sec": 41.8,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_06.jpg",
+    "samples": [
+      {
+        "start": 1147.8,
+        "sim": 0.897,
+        "text": "Verónica, no puedes enamorarte de mí."
+      },
+      {
+        "start": 172.44,
+        "sim": 0.939,
+        "text": "Mentira, mentira."
+      },
+      {
+        "start": 180.54,
+        "sim": 0.908,
+        "text": "¿Que sientes que estás haciendo poco y podrías dar más?"
+      },
+      {
+        "start": 1097.04,
+        "sim": 0.863,
+        "text": "¿Quién con quién?"
+      },
+      {
+        "start": 242.86,
+        "sim": 0.872,
+        "text": "Que así no baja, ¿eh?"
+      },
+      {
+        "start": 1062.32,
+        "sim": 0.887,
+        "text": "Y no tienes ni puta idea."
+      }
+    ]
+  },
+  "SPEAKER_07": {
+    "count": 163,
+    "duration_sec": 178.0,
+    "sheet": "/home/polaper/qvmt-behavior-pipeline/work/speakers/SPEAKER_07.jpg",
+    "samples": [
+      {
+        "start": 539.24,
+        "sim": 0.819,
+        "text": "Dinero es fácil."
+      },
+      {
+        "start": 283.38,
+        "sim": 0.727,
+        "text": "Saca anda."
+      },
+      {
+        "start": 210.5,
+        "sim": 0.807,
+        "text": "Eso es muy fácil decirlo, Borja."
+      },
+      {
+        "start": 1146.6,
+        "sim": 0.911,
+        "text": "Perdonate lo que te he hecho de verdad Te perdono, vamos, no me lo hacía Te quiero, Borja, te quiero Yo también te quiero, yo se lo voy Por cierto, por cierto"
+      },
+      {
+        "start": 624.74,
+        "sim": 0.745,
+        "text": "¿Cuándo habéis ido a París?"
+      },
+      {
+        "start": 1178.0,
+        "sim": 0.846,
+        "text": "y, joder, y fiestas de pijama y no sé qué."
       }
     ]
   }

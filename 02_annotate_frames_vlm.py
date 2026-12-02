@@ -101,7 +101,7 @@ def main():
 
     for s in segs:
         mid_t = 0.5 * (s["start"] + s["end"])
-        if s["video"] != last_video or (mid_t - last_t) >= 1.8:
+        if s["video"] != last_video or (mid_t - last_t) >= 2.0:
             last_video = s["video"]
             last_t = mid_t
             last_kid = s["id"]

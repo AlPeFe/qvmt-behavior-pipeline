@@ -1,0 +1,7175 @@
+[
+  {
+    "meta": {
+      "scene_id": 1,
+      "video": "videoplayback",
+      "start": 0.0,
+      "end": 29.62,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pongo cara de héroe para grabar el video.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "¡Vamos!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 2,
+      "video": "videoplayback",
+      "start": 20.0,
+      "end": 31.0,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "movil"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da tiempo a meterse en líos.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Me apetece ir al cine."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo estoy pillando en descuido.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Te vienes, Verónica."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Parece que no se dio cuenta.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No sé si me gusta esa señal.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está preparado para pillarle.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Joder, pues esto es buena señal."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ahora sí que lo tiene claro.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Joder, macho."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé cómo actuar ahora.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "No tiene novio, me invitan al cine."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Voy a aprovechar cada segundo.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "excited",
+        "speech": "Esto es ir a poco a poco, tío."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se lo voy a liar directamente.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que responder rápido.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ahora mismo la contesto."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 3,
+      "video": "videoplayback",
+      "start": 31.02,
+      "end": 35.5,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "movil",
+        "sofa",
+        "tv remote"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le echo una zurra por meterse con Verónica de nuevo.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Oye, cuidado con lo que le pones que todavía la cagas, ¿eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No entiendo por qué sigue metiéndose en líos.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "confused",
+        "speech": "¿Cómo?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le doy un ultimátum antes de que se vaya más lejos.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Cúrratelo con Verónica."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pensé que era un plan, pero ahora me siento pillado.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Buah."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 4,
+      "video": "videoplayback",
+      "start": 35.5,
+      "end": 37.06,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Ya sé cómo meterle el pie en el culo.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Ya está aquí el listo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 5,
+      "video": "videoplayback",
+      "start": 37.06,
+      "end": 40.0,
+      "location": "otro",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué? No sé cómo hacerlo bien.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Anda que no sabré yo de mensajes guayones."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 6,
+      "video": "videoplayback",
+      "start": 41.42,
+      "end": 50.02,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le quiero dar un golpe pero me contengo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el inocente.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué haces?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No sé cómo seguir con esta charla.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No entiendo porque me mira así.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que me he metido en líos.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Con este mensaje quedo como un rey, macho."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Espero que no se vaya a liar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Cómo un rey?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No puedo creer lo que leo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué es eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No entiendo nada, ¿qué coño dice?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está bien, ya he dicho suficiente.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Eso es una puta mierda, Borja."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¡No puede ser! ¡Me han pillado!",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "neutral",
+        "speech": "¿Pero qué dices?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 7,
+      "video": "videoplayback",
+      "start": 50.02,
+      "end": 50.62,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué coño me hace esto?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "annoyed",
+        "speech": "¿Pero por qué?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 8,
+      "video": "videoplayback",
+      "start": 50.68,
+      "end": 52.78,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la guinda al pastel, ya está harto.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Para saber si un mensaje está bien o mal, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Lo he pillado follando con su madre.",
+        "action": "check_phone",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Sí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 9,
+      "video": "videoplayback",
+      "start": 52.82,
+      "end": 58.94,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la mano encima antes de que se vaya por las ramas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Y ahora qué? No te crees ni tú lo que dices."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que salirme con la tangana, aunque sea con un mentira.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Pues que me has pillado follando con Verónica, ¿qué?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 10,
+      "video": "videoplayback",
+      "start": 58.94,
+      "end": 72.58,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "tv",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La puta que me parió, ¿qué coño hice?",
+        "action": "sit",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Patético,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y esto es lo máximo que puedo hacer?",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "patético."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que dejar de mandar mensajes tontos.",
+        "action": "check_phone",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Y a saber cuántos mensajes habré mandado de esos."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 11,
+      "video": "videoplayback",
+      "start": 72.62,
+      "end": 86.98,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "celular",
+        "movil",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado redondo con su mensaje de WhatsApp.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Borra, borra todo eso."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Sé que está intentando meterse conmigo, pero no me engaña.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Vamos a mandar un mensaje entre los dos."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Espero que esta vez sea coherente y no se vaya por las ramas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Primero, saludo inicial, que es importante."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y quién se iba a creer ese rollo de 'Hola, ¿qué tal?'?",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "A ver, algo así, algo así."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo de antes era un error, ahora me toca pillarle en falta.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "defensive",
+        "speech": "¿Qué es eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Mierda, ya sé que me ha pillado, no puedo seguir mintiendo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme pasar por algo, aunque sea con un '¿qué es eso?'",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué es eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no aguanto, esto me está matando, ¿por qué no me deja en paz?",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ahora sí que me tiene que responder, no puede seguir jugando.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Cómo andamios?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pues claro que estoy bien, ¿qué te pasa?",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Sí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 12,
+      "video": "videoplayback",
+      "start": 87.24,
+      "end": 88.46,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "celular"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da tiempo a pensar antes de meterse con él.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "¿Andamios?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se le ocurre preguntarme algo tan absurdo.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Sí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 13,
+      "video": "videoplayback",
+      "start": 89.4,
+      "end": 90.02,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he pillado mirando mi Instagram, ahora tiene que aguantarme.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 14,
+      "video": "videoplayback",
+      "start": 90.24,
+      "end": 100.36,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy enseñando algo tan básico que ni siquiera se da cuenta.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Será como andamos A ver, Joseba, que es adrede, joder, que está mal escrito adrede"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora le explico que es un juego de palabras, pero ya sé que no lo entenderá.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Humor surrealista de ese chanante A lo muchachada na'y"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 15,
+      "video": "videoplayback",
+      "start": 100.94,
+      "end": 109.3,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le cuento un chiste malo para parecer guay.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Pues el otro día en la obra, el gallego soltó un como andamios."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 16,
+      "video": "videoplayback",
+      "start": 109.34,
+      "end": 123.6,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "movil",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la guinda al pastel con una pregunta directa.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Fuera, bórralo todo, dale a suprimir."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que quiero es que se vaya al carajo.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Ahí, empieza por una palabra simple, hola."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pregunto algo sencillo y ya se pone nervioso.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "¿Qué es eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No entiendo nada, ¿qué quiere decirme?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está siendo un caso, le meto presión.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué coño es eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No sé por dónde empezar, ¿de qué habla?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme pasar por algo, aunque sea mentira.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "¿HLA?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que le sirva, aunque sea por la mínima.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Sí, hola, hola."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se lo he pillado, ahora veremos si se escapa.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Ya estás, a lo rata, ahorrándote palabras."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 17,
+      "video": "videoplayback",
+      "start": 123.6,
+      "end": 125.42,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he metido la pata, pero aún no sé cómo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Vaya."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo tiene pillado, mejor lo corto antes de que se meta más.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Trae aquí que eres un rata."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 18,
+      "video": "videoplayback",
+      "start": 125.42,
+      "end": 128.1,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la guinda al pastel y ya está.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Hay que poner que poner todas las palabras acentos mayúsculas y minúsculas"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 19,
+      "video": "videoplayback",
+      "start": 129.16,
+      "end": 150.52,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "tv",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy mostrando mi lado más romántico, aunque sea en directo.",
+        "action": "check_phone",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "a ver tanto te cuesta esto hola pero por una admiración o algo no para un toque alegre que lo que sos desesperado borja vaya mira desesperado también o la vero así para empezar está de puta madre pero verónica Verónica sí,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerlo bien, sino se enfade.",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "es muy simple, Joseba."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No le creo ni un pelo, tiene que estar mintiendo.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué dices?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé cómo impresionarla, aunque sea con tonterías.",
+        "action": "check_phone",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "Mejor esto."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que se dé cuenta de lo guapo que soy.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero que sepa que puedo ser romántico cuando quiero.",
+        "action": "sit",
+        "target": "verónica",
+        "emotion": "excited",
+        "speech": "¿Así sí?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 20,
+      "video": "videoplayback",
+      "start": 150.98,
+      "end": 155.78,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le echo una bronca directa, no quiero complicaciones.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "A menos letras, menos romántico eres, Borja."
+      },
+      {
+        "speaker": "Borja",
+        "think": "No sé si estoy siendo romántico o me están follando el cuento.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Si sigue así se va a liar, mejor lo corto antes de que se meta más.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Tú verás."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 21,
+      "video": "videoplayback",
+      "start": 155.84,
+      "end": 158.7,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado la espalda a mi propia oportunidad.",
+        "action": "sigh",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Bueno, bueno."
+      },
+      {
+        "speaker": "Otro",
+        "think": "No tiene ni idea de cómo se las ingenió para meterse en esta situación.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Pues ni pa' ti, ni pa' mí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 22,
+      "video": "videoplayback",
+      "start": 160.14,
+      "end": 172.46,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado el visto bueno a mi plan de conquista.",
+        "action": "check_phone",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Así sí, así sí."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se ha creído que le estoy dando permiso para meterse en líos.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Tú verás, tú verás."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora es oficial, voy a pedirle salir.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "excited",
+        "speech": "Hola, Verónic."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le pongo un poco de drama, seguro que acepta.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Me encantaría ir al cine contigo."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pensaba que era un juego, pero ahora se lo toma en serio.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Puta mierda."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No sé qué pensar, pero tampoco quiero perderlo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Bueno, me da igual."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que quiere es meterse en problemas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "tired",
+        "speech": "Se lo escribo y se lo mando."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya está hecho, solo falta esperar a que se dé cuenta.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Y ya está."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Voy a dejar todo en orden, incluso mis mensajes.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Va a tener que hacer una carpeta con mis mensajes."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No se lo cree ni él, pero me cansa de escucharlo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Cómo que una carpeta?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 23,
+      "video": "videoplayback",
+      "start": 172.46,
+      "end": 175.74,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy poniendo nervioso con la pregunta directa.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Pero cuántos mensajes le mandas al día?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No quiero dar números, pero me siento pillado.",
+        "action": "check_phone",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Bueno, sin más."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 24,
+      "video": "videoplayback",
+      "start": 176.04,
+      "end": 179.6,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le doy un toque de realidad antes de que se vaya demasiado lejos.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Si le mandas uno o dos, así como amigos, está bien para conoceros y tal."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 25,
+      "video": "videoplayback",
+      "start": 179.68,
+      "end": 203.38,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando una paliza moral, pero se la merece.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "A partir del tercero, ella empieza a oler que vas detrás suyo, Borja."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo he pillado follando con sus amigos, tiene que acabar.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿ Lo huele Y algunos más así Si le mandas 5 o 6, de loco salido total"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que parecer normal, aunque sea mentira.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Ya."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Sé que se está mosqueando, pero no le doy tregua.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "annoyed",
+        "speech": "¿ Lo huele Y algunos más así Si le mandas 5 o 6, de loco salido total"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se me escapa algo, pero no quiero reconocerlo.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "confused",
+        "speech": "Estás todo el día pensando en ella Ya, y más por cada, vamos, por su sociedad ¿Más?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que necesito es meterle un palo en el culo.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Sí Eso es de loco psicópata"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le pego un grito por el culo, ya está hecho.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "De estos que tienen que estar encerrados Porque no pueden estar con la sociedad"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No puedo seguir, me da vergüenza.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Puedes?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No aguanto más, me están matando.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "No, no,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Me rindo, no vale la pena.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "por nada"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 26,
+      "video": "videoplayback",
+      "start": 213.06,
+      "end": 233.48,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "cama"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he mandado un mensaje de trabajo, pero se lo ha interpretado todo a mi favor.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "vamos a ver que me saqué un bono de mil mensajes y me caducaba esa semana bueno que se lo mando ahora ya está ahora sí sí ahora mal mal porque es hora de curro y qué pasa borja va a creer que piensas"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se lo va a tomar como una confesión, pero le hace falta un palo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "paras de trabajar para escribirle."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que necesita es un buen tiro en la cabeza para dejarlo en paz.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Claro, claro."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Se va a pensar que estoy interesado en ella? No, no, no, solo era un mensaje de trabajo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "¿Y se va a pensar que voy detrás de ella?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Si no te crees tú lo que dices, tampoco vas a convencer a nadie.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Claro."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Tengo que hacer algo antes de que se vaya pensando que me gusta.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ah, bueno, tienes razón."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Mira que te lo has buscado, ahora te toca pagar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Pues nada, se lo mando a la noche y ya está."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿A la noche? ¿En serio? Me acabo de liar de puta.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "¿A la noche?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Te lo has metido entre ceja y ceja, ahora corre.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Mal, mal, mal."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "¿De qué coño hablas? ¿Es que no ves que te has liado?",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Mal?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 27,
+      "video": "videoplayback",
+      "start": 233.48,
+      "end": 248.72,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando un golpe bajo pero directo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Por qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sigo confundido, pero no quiero admitirlo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "Peor."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero que me explique, pero no sé si aguanto la respuesta.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Pero peor por qué, Joseba?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo que le pasa a Borja es un caos, pero no puedo evitarlo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Joder, Borja, porque va a creer que tú piensas en ella antes de dormirte."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Debo hacerle ver que su actitud es absurda y peligrosa.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Y eso suena raro."
+      },
+      {
+        "speaker": "Borja",
+        "think": "No entiendo por qué se molesta tanto, pero tampoco quiero meterme.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ahora sí que le he dado en el clavo, solo falta que se derrumbe.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Tú en la cama pensando en ella?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no soporto más, me siento pillado y desesperado.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Joder, Joseba, pues todo mal, todo mal."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Necesito respuestas ahora, no puedo seguir así.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "¿Entonces cuándo se lo mando?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo la culpa al sistema, como si fuera algo que yo controlara.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Hay una franja horaria ¿Franja horaria?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 28,
+      "video": "videoplayback",
+      "start": 248.76,
+      "end": 271.26,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "movil"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando vueltas a algo importante.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "No la conoces No Que es 7 a 10 7 a 10"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé lo que pasa, mejor lo corto.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Ni curro ni hora de dormir"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Esto no tiene sentido, mejor lo pongo en perspectiva.",
+        "action": "check_phone",
+        "target": "room",
+        "emotion": "confused",
+        "speech": "Es una frontera sin definir Joder, pues si queda media hora, Joseba, todavía"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Me siento pillado, mejor me defiendo.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "35 minutos Pues nada Que cuando tiene razón el Josebas, ¿se le da?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que me he pasado, pero aún así no me rindo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Mira, no quiero precipitarme Esperamos y ya está Si te lo digo lo digo yo, Borja, que las pizzas no llevan a nada bueno."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que veo es que se ha metido en lío.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "O sea, anda que no tengo experiencia yo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que actuar rápido antes de que se vaya.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Mensaje de Verónica."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí, esto puede cambiar todo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "excited",
+        "speech": "A ver."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 29,
+      "video": "videoplayback",
+      "start": 276.62,
+      "end": 295.44,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "periódico"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué coño he hecho?",
+        "action": "look_at_camera",
+        "target": "camera",
+        "emotion": "nervous",
+        "speech": "¡Qué chorradas tengo que escuchar!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pero qué cojones dice esta gente.",
+        "action": "look_at_camera",
+        "target": "camera",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el duro con todo el mundo.",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "tired",
+        "speech": "Por Dios, pero qué chorradas."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya me estoy cansando de esta situación.",
+        "action": "read",
+        "target": "phone",
+        "emotion": "confused",
+        "speech": "Por eso hace siete que no leo un periódico Porque es que es abrirlo Y no lees más que tonterías"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 30,
+      "video": "videoplayback",
+      "start": 295.44,
+      "end": 305.22,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "periódico"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Soy un tipo normal, pero hoy me siento como un revolucionario.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "eso es una moda sin más, joder, eso es lo que es"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le da vueltas a lo mismo, pero sigue creyéndose el gran líder ambiental.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Una chorrada que se han inventado cuatro hippies Para ir de guays"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le pongo un poquito de drama, puede que me escuche.",
+        "action": "point_at",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Pero si es solo apagar las luces durante una hora Para que el planeta respire"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Espera a ver cómo se desmonta esta idea de Borja.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "annoyed",
+        "speech": "No No te lo pierdas"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 31,
+      "video": "videoplayback",
+      "start": 305.22,
+      "end": 311.46,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Ahora hasta el planeta tiene que aguantarme, qué drama.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "que ahora resulta que el planeta respira."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y qué coño viene después? ¿Le echo comida a la atmósfera?",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "¿Pero qué va a ser lo siguiente?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Tengo que hacer algo por el clima? Como si yo pudiera meterme en eso.",
+        "action": "gesticulate",
+        "target": "air",
+        "emotion": "defensive",
+        "speech": "¿Sacarle unos filetes para que coma?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 32,
+      "video": "videoplayback",
+      "start": 311.56,
+      "end": 332.5,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "tv",
+        "remote control"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le quiero dar una zurra de risa por meterse en líos.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "O sea, que tú entonces no lo haces, ¿no?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pensé que era una broma, pero parece que no. Me he liado.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Pues claro que no, Joseba, venga ya, apagarlo todo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Qué coño significa eso? No entiendo nada. Está confuso.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se mete en follones, pero esta vez es grave.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Pero estamos locos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he jodido. Mejor me pongo dramático.",
+        "action": "point_at",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Encima que tengo el emuli bajándome a tope, a tope, a 80K Joseba, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Mierda, ahora se me escapa algo. Debo estar pillado.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Que me está a punto de bajar las crónicas de Narnia, la tercera, no la del príncipe Caspian."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le doy un ultimátum. Ya está harto de sus tonterías.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "defensive",
+        "speech": "Pues tú no lo hagas, pero..."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No aguanto más. Le echo la culpa a algo externo.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando un ultimátum. Esta vez no se lo pasaré por alto.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Quién vive aquí debajo?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se me ha escapado algo. Ahora tiene que salirme con la suya.",
+        "action": "look_at_camera",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué pasa con Verónica?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 33,
+      "video": "videoplayback",
+      "start": 332.5,
+      "end": 341.0,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "tv",
+        "remote control"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando la clave para que se vaya directo al palo.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "A ver... A las tías les encanta el rollo ecologista, Borja."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé cómo meterle el clavo sin que se defienda.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Es lo primero que se fijara en un hombre, que sea sensible y que se preocupe por estas cosas del medio ambiente."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 34,
+      "video": "videoplayback",
+      "start": 341.02,
+      "end": 365.7,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "mesa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora me pide que cuente mis años de ecoconsciencia?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Ni puta idea tiene."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La única cosa ecológica que he hecho es meterme en líos.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Menudo topicazo lo de las tías ecologistas."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Cuándo coño voy a salir de esta situación?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "A ver si pasamos página, por favor, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Es ella o es la web?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "confused",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Cumpleaños? ¿De quién?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "confused",
+        "speech": "¿Tienes cumpleaños?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "¿Acaso no se da cuenta de que no es un tema personal?",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Por las velas, dices?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "¿Cómo se le ocurre preguntar eso?",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "No, es para tener luz en casa durante la hora del planeta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora me culpa de la extinción?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "A ver, que yo soy el primero que escucha los llantos del planeta, como para no oírlos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué me mira así?",
+        "action": "sigh",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Si nos estamos cargando el planeta, señores."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "¿No se da cuenta de que es un tipo muy especial?",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "happy",
+        "speech": "Borja, esto es maravilloso."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 35,
+      "video": "videoplayback",
+      "start": 365.7,
+      "end": 368.36,
+      "location": "comedor",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "candelabro",
+        "candle"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y esto qué tiene que ver con mi vida?",
+        "action": "look_at_camera",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Pues claro, si todos hacen esfuerzos, ¿qué no se puede hacer?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 36,
+      "video": "videoplayback",
+      "start": 368.36,
+      "end": 374.92,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "webcam",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando un show de lo más dramático, pero nadie se da cuenta.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Sí, sí, de verdad que sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pongo drama hasta en las cosas mínimas, como si fuera un actor.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "y para no oírlos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy exagerando el tema ecológico como si fuera mi causa personal.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Si nos estamos cargando el planeta, señores."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Lo veo interesado, pero aún no ha entendido el mensaje real.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Borja, esto es maravilloso."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Intento ver algo positivo en su actitud, aunque sea superficial.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Saber que la gente está haciendo este esfuerzo por el planeta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora le pongo presión con un grito dramático, como si fuera yo quien lo descubre.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Sí, sí, de verdad que sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La quiero sorprender con un grito falso, esperando que lo note.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Calla, calla, calla."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no aguanto más, necesito que lo escuche, aunque sea por obligación.",
+        "action": "sigh",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "¿No lo escuchas?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No sé qué pasa, pero parece que no escucha nada.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "¿Cuál?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Debo hacerlo más claro, pero no puedo dejar de actuar como si fuera un héroe.",
+        "action": "sigh",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "No lo escuchas."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 37,
+      "video": "videoplayback",
+      "start": 375.32,
+      "end": 378.4,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "webcam",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le da un toque poético para meterse en su cabeza.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Es el planeta, que está respirando."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Reacciona como si hubiera entendido algo profundo.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Yo lo oigo, ¿eh?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 38,
+      "video": "videoplayback",
+      "start": 378.98,
+      "end": 405.28,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy follando la cara con la realidad.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Pero qué dices, por favor?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Soy el protagonista de mi propia absurda obra.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "La vida, Joseba, la vida."
+      },
+      {
+        "speaker": "Borja",
+        "think": "No puedo dejar de presumir de mis locuras.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "Sin música, sin televisión."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya he roto la cuarta pared, ¡me da igual!",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Solo seía yo y lleno de velas macho."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora voy a liarla aún más, solo falta la luz rosa.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "excited",
+        "speech": "macho bueno que parecía una escena de playboy sólo faltaba la luz rosa y la música de saxofón"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Mierda, ya me he pillado, mejor hago como si nada.",
+        "action": "check_phone",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "bueno bueno oye esta caja de velas que no será para lo que yo creo no no no no a ver"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que salir corriendo antes de que me descubra.",
+        "action": "stand",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "borja a ver qué pasa qué pasa yo se va a ver a ver la tierra tiene que respirar sí o no ahora resultaado una vez,"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 39,
+      "video": "videoplayback",
+      "start": 405.28,
+      "end": 426.94,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el interesante, pero no me pillen en falta.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "ya vale, ¿no?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando vueltas al tema, pero no quiero sonar mal.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Pues de eso nada, que el planeta tiene que respirar de vez en cuando."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Esto huele a gato, pero prefiero seguir con mi historia.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "¡Hombre, por favor!"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Lo siento, pero no caigo en sus excusas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Lo único, Borja, no he leído por ninguna parte que hoy también se hiciera a la hora del planeta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento parecer informado, pero sé que no lo soy.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Sí, sí, Verónica."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy buscando una salida digna, aunque sea absurda.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Lo que pasa es que solo nos hemos enterado, pues, la gente que estamos más metida en el mundillo, ¿sabes?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Ya empiezo a dudar de su sinceridad.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "¿Te mueves mucho por estos círculos?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Prefiero no dar detalles, pero tampoco quiero sonar falso.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Bueno, sin más."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora toca meterle un golpe bajo con el eco de mis palabras.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Me mandó un mensaje el presidente de Greenpeace."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que se crea mi actitud, porque yo no soy capaz de ella.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "¡Qué guay!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 40,
+      "video": "videoplayback",
+      "start": 427.06,
+      "end": 445.82,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "mesa",
+        "candelabro"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando un discurso épico sobre mis intenciones románticas.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Sí, sí, sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy mostrando mi compromiso con el amor y la familia.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Vamos, yo hago lo que sea, Verónica, lo que sea, por dejar un planeta sano a nuestros hijos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero demostrar que soy un hombre de principios.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "A hijos en general."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy repitiendo mi lema como si fuera un mantra.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Ese es mi lema."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy justificando mi comportamiento con palabras vacías.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Y lo siento mucho al que le fastidie."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento cubrir mi falta de coherencia con una disculpa falsa.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Lo siento mucho."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Pienso que todo esto huele a falso y a exceso.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Ya, pero un poco raro que hayas llenado la habitación con pétalos de rosa."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Trato de justificar el desorden con una explicación absurda.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Ah, no, esto es naturaleza, ¿no?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy pillado y quiero salirme con la mía.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Para estar cerca de la naturale"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 41,
+      "video": "videoplayback",
+      "start": 447.22,
+      "end": 472.48,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Otro",
+        "think": "Le estoy dando calorcitos y ya se pone dramático.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Es naturaleza es lo de la botella de vino, naturaleza también hubo, no es naturaleza, Borja, no me gusta lo que estás haciendo, a ver, yo me voy, que me enamore, te parece malo que enamorarte y no, yo no he dicho nada, enamorarte va la mentira, la mentira se descubre, Borja, explotó, a ver, yo me voy, yoba,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me ha pillado con el pelo puesto.",
+        "action": "gesticulate",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Tú no sabes lo que es estar con Verónica una hora rodeado de velas."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya se me escapa el control, mejor apurar el tema.",
+        "action": "stand",
+        "target": "verónica",
+        "emotion": "excited",
+        "speech": "Tú no sabes lo que es estar así, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se me está saliendo el tiro por el caño, mejor meterse en agua.",
+        "action": "point_at",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Joseba, te digo que una hora más estoy con ella y cae fijo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 42,
+      "video": "videoplayback",
+      "start": 472.54,
+      "end": 479.06,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el interesante aunque sea solo con la webcam.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Este mismo sábado."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy buscando un momento para dar la gran sorpresa, pero me sale todo mal.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Y lo de una hora es por decir algo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero parecer seguro, pero dentro de mí estoy hecho papilla.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Porque yo creo que en diez minutos... ¡Cae fijo!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 43,
+      "video": "videoplayback",
+      "start": 479.1,
+      "end": 481.34,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "mesa",
+        "magazines"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le da tiempo a pensar que sí, pero ya está todo decidido.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "nervous",
+        "speech": "¿El sábado?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Lo tiene claro, pero no quiere decirlo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Uf, imposible."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 44,
+      "video": "videoplayback",
+      "start": 481.4,
+      "end": 483.72,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "mujer",
+        "revista"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le da tiempo a decir algo antes de seguir con su plan.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "He quedado con Luis para ir al cine."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y yo qué? ¿Esperaba que me invitaran?",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Ah, con Luis."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 45,
+      "video": "videoplayback",
+      "start": 484.46,
+      "end": 490.4,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "magazines",
+        "mesa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando importancia a algo mínimo porque sí.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Bueno, a ver, que yo lo digo más que nada por el planeta, eh."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy justificando mi actitud con tonterías.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Por el tema de que respire y tal."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento sonar importante aunque sea absurdo.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "Pero que si no puedes, no pasa nada, Verónica."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 46,
+      "video": "videoplayback",
+      "start": 490.46,
+      "end": 505.14,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "mesa",
+        "magazines",
+        "manga"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La tengo en el bote, soy un crack.",
+        "action": "gesticulate",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "Ya me encargaré yo solo de salvarle."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Le estoy dando opciones, puede que se mueva.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Mira, en vez de a las siete y media, puedo ir a la sesión de las diez."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Si le doy tiempo, quizás acepte mi oferta.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Y así antes puedo hacer la hora del planeta contigo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le hago creer que es su idea, pero todo es mentira.",
+        "action": "check_phone",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Luis, si me estás viendo, ¿sabes con quién vas a ir al cine este sábado?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le echo la culpa a su amiga, así no se da cuenta.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "¡Con tu p*** madre!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No tiene remedio, le jodo directamente.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "annoyed",
+        "speech": "Imposible."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 47,
+      "video": "videoplayback",
+      "start": 505.14,
+      "end": 507.12,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La he liado, ya sé que no tiene sentido.",
+        "action": "look_at_camera",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "A las 10 tampoco, no, ¿no?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No entiendo por qué se empeña en meterse en líos.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "¿Por qué?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 48,
+      "video": "videoplayback",
+      "start": 507.44,
+      "end": 511.24,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le tengo que liar el tema del maratón, solo queda hacerlo bien.",
+        "action": "gesticulate",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "Porque este sábado toca el Maratón del Planeta, Verónica."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 49,
+      "video": "videoplayback",
+      "start": 511.28,
+      "end": 517.9,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le tiene ganas, pero no quiere meterse en lío.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "¿El Maratón del Planeta?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que demostrar que soy capaz, aunque sea para impresionar a Verónica.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Sí, sí, sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si no puedo hacerlo, me pica la vergüenza, así que cojo el pelo y sigo.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "defensive",
+        "speech": "Son cuatro horas del tirón ahí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pongo cara de sufriente porque sé que se lo estoy diciendo todo.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Vamos, que no se puede encender ni el móvil."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le quiero dar un toque de drama para que piense que soy valiente.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Pero ojo, ¿eh?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 50,
+      "video": "videoplayback",
+      "start": 517.9,
+      "end": 520.42,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tengo que meterme en algo, pero no me da tiempo a pensar.",
+        "action": "sigh",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Que yo no quiero fastiarte ningún plan."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿En serio? ¿Esperaba que dijera algo más?",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "confused",
+        "speech": "¿Eh?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 51,
+      "video": "videoplayback",
+      "start": 520.42,
+      "end": 537.64,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando un toque directo, ya sé que se pone hecho polvo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Sin que me meta el morro."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Lo único que quiero es meterme en su drama, aunque sea por teléfono.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Que no aguanta, ninguna tía puede aguantar eso, Joseba."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora me tiene pillado, mejor cambio de tema antes de que se vaya.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Vamos a ver, Roja, eso es engañar."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Sé que se está follando todo, pero voy a hacerlo rápido y seco.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Estás engañando otra vez."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Nunca he sido un mentiroso, solo que no se lo creo ni a mí mismo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Joseba, que yo nunca he engañado, hombre."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si se le ocurre decir algo, se lo tengo grabado, pero ahora no.",
+        "action": "sit",
+        "target": "todos",
+        "emotion": "nervous",
+        "speech": "Nunca he engañado."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 52,
+      "video": "videoplayback",
+      "start": 537.64,
+      "end": 559.48,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "cama",
+        "sofa",
+        "ventana",
+        "lámpara"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Padre",
+        "think": "¿En serio?",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Hijo, hijo, he robado dos lechugas en el huerto del Antonio."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Dos lechugas?",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "confused",
+        "speech": "¿Cómo dos lechugas?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Para el sábado.",
+        "action": "sigh",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "Sí, para lo de pasar el sábado como si estuviéramos en el pueblo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le cuento la historia.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "¿Te acuerdas aquella historia que me contaste que íbamos a hacer?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Limpiar y cenar.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "Limpio las lechugas y cenamos, ¿vale?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Toma nota.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "Venga, venga."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya me he cansado.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "tired",
+        "speech": "Vale, vale."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Mentira por mentira.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "¿Qué engañar?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Lo tiene todo planeado.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "Pues sí que le engaña un poco a mi padre para explicarle que el sábado no encienda la luz."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Nada de luces.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "Ni la luz, ni electricidad, ni hostias."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 53,
+      "video": "videoplayback",
+      "start": 559.88,
+      "end": 560.96,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Parece que hoy también voy a tener que hacerme el interesante.",
+        "action": "sit",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Pues como en el pueblo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 54,
+      "video": "videoplayback",
+      "start": 563.4,
+      "end": 572.94,
+      "location": "comedor",
+      "characters": [
+        "Borja",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "vino",
+        "velas",
+        "mesa",
+        "candelabro"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Ahora esto? No me jodas.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "¿eh?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Ya lo he decidido, no puedo seguir así.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Espera, Borja, que quiero decirte una cosa."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tiene que ser algo grave, ¿qué coño pasa?",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "confused",
+        "speech": "Sí, sí, dime, dime, tranquila."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No voy a permitir que siga siendo un idiota.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "He hablado con un amigo ecologista."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le da tiempo a meterse en más problemas.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "deadpan",
+        "speech": "Sí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 55,
+      "video": "videoplayback",
+      "start": 573.2,
+      "end": 575.4,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "tv",
+        "mesa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué? ¿Le cuento que la he liado con el calendario?",
+        "action": "look_at_camera",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Pero ¿qué coño te ha dicho que no existe?"
+      },
+      {
+        "speaker": "Otro",
+        "think": "Está pillado, mejor le echo agua encima.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Que la maratón de esta noche no existe, tonto. La has cancelado tú."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 56,
+      "video": "videoplayback",
+      "start": 575.6,
+      "end": 578.86,
+      "location": "comedor",
+      "characters": [
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "candelabro",
+        "botella",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Tiene que hacerse el interesante, pero se le nota la pata gorda.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Bueno, no, es que... Y la anterior hora del planeta tampoco."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 57,
+      "video": "videoplayback",
+      "start": 578.86,
+      "end": 590.86,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le tengo que salir con una historia de coña porque no quiero meterme en problemas.",
+        "action": "look_at_camera",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "¡Toma el pilladón!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora tengo que hacer creer que todo esto tiene sentido, aunque sea mentira.",
+        "action": "look_at_camera",
+        "target": "verónica",
+        "emotion": "defensive",
+        "speech": "Mira, Verónica, te lo puedo explicar."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Ya sé que está metido hasta el cuello, pero no me jode seguir escuchándole.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "No hace falta que digas nada, Borja."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Lo único que quiero es que me cuente la verdad, pero parece que no sabe cómo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Me he dado cuenta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La situación se complica, pero no voy a dejar que me pillen en falta.",
+        "action": "sit",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Sí, lo sabes, de verdad."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Parece que se está agachando, pero aún así no me convence.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "tired",
+        "speech": "Estáis sin un duro."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Su actitud me da igual, solo quiere que me vaya de aquí.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Y os han cortado la luz."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Joder, ya lo he pillado, ¿qué coño hago ahora?",
+        "action": "sit",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "No, no, no."
+      },
+      {
+        "speaker": "Otro",
+        "think": "Es evidente que no le importa lo que piense nadie, solo se cuida a sí mismo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Es que está claro, Borja."
+      },
+      {
+        "speaker": "Otro",
+        "think": "No soporto más esta conversación, ya me canso de sus tonterías.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Me lo podías haber dicho desde el principio."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 58,
+      "video": "videoplayback",
+      "start": 590.9,
+      "end": 596.98,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "mesa",
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La puta madre, ya me han pillado con las manos en el saco.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Pero, Verónica, que no es así la cosa."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿En serio? Esto se pone feo, mejor hacerse el ofendido.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "¿Te lo puedo explicar?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Ya está claro, lo de su padre es un tema tabú para él.",
+        "action": "idle",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Borja, ayer vi a tu padre robando lechugas en un huerto."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 59,
+      "video": "videoplayback",
+      "start": 597.18,
+      "end": 599.02,
+      "location": "comedor",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "candelabro",
+        "candle",
+        "mesa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado follando con la madre de su jefe.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Oh, Dios mío."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La situación se pone más gorda cada día.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Mi padre otra vez."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 60,
+      "video": "videoplayback",
+      "start": 600.5,
+      "end": 615.82,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "velas",
+        "cama",
+        "webcam",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he metido la pata, pero ahora tengo que salirme con la tangana.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Toma."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿En serio? Ahora sí que se me escapa algo.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "confused",
+        "speech": "Mira."
+      },
+      {
+        "speaker": "Borja",
+        "think": "No puede estar diciendo eso, tiene que ser un error.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No, no puede ser, me estoy volviendo loco.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "No, no, no."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Ya está claro, quiere meterse con él.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Coge los 20 euros, Borja."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No se lo va a creer, pero no le queda más remedio.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Espera, ya sé lo que pasa, se está montando un drama.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Que no podéis vivir como mendigos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora es cuando se lo digo, aunque sea con cara de tonto.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "excited",
+        "speech": "Pues nada, ha llegado la hora de decirle la verdad a Verónica."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Esta será mi oportunidad para ganarme su respeto, aunque sea con un mal rato.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Me la voy a jugar."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya está hecho, solo me falta decirlo, aunque sea con la cara de bobo.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Le voy a decir todo lo que siento."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 61,
+      "video": "videoplayback",
+      "start": 615.86,
+      "end": 617.66,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "velas",
+        "cama",
+        "tv",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La verdad es que me he jodido, pero prefiero meterla en el bote.",
+        "action": "drink",
+        "target": "verónica",
+        "emotion": "defensive",
+        "speech": "Mira, Verónica, te voy a decir la verdad."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 62,
+      "video": "videoplayback",
+      "start": 617.88,
+      "end": 621.06,
+      "location": "comedor",
+      "characters": [
+        "Veronica",
+        "Otro"
+      ],
+      "objects": [
+        "velas",
+        "mesa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pongo cara de víctima porque no sé cómo salirme de esta.",
+        "action": "gesticulate",
+        "target": "verónica",
+        "emotion": "defensive",
+        "speech": "Ni nos han cortado la luz, ni en mi casa tenemos problemas de dinero."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 63,
+      "video": "videoplayback",
+      "start": 621.5,
+      "end": 656.12,
+      "location": "habitacion",
+      "characters": [
+        "Veronica",
+        "Otro",
+        "Borja",
+        "Joseba",
+        "Padre"
+      ],
+      "objects": [
+        "velas",
+        "mesa",
+        "cama",
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Esto es porque quiero hacerme el profético y meter la pata.",
+        "action": "look_at_camera",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "En realidad todo esto es porque..."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Meto la pata con mi drama y busco culpables.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Mirejo, dos palamas se cazaban frente del ayuntamiento esta noche cerramos toma 50 euros y cenar algo decente por dios yo me voy he quedado con luis"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Siento que mi drama se escapa de mis manos.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "yo entiendo que las cosas en la vida tienen un principio y un final nacen y mueren es el ciclo la vida y yo lo respeto que cierre de chiripas los cojones."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo la bronca directa y sin pelos en la cabeza.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Que sí, Borja."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que veo es la puta multa y el dueño que no la paga.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "5.000 euros de multa por ruidos."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No le doy bola a su nostalgia, solo le cuento la realidad.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Y el dueño no lo puede pagar."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento recordar momentos compartidos, pero se pierde en sus palabras.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "Pero, Joseba, ¿no te das cuenta que ahí hemos pasado toda nuestra juventud?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero demostrar que esos momentos son importantes para mí.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "neutral",
+        "speech": "Toda, toda."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Busco conectar con su nostalgia, aunque sea desde la tontería.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "El calimocho con mora, el claro con gas."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le corto en seco con lo único que importa: la multa.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Los chupitos de peché."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 64,
+      "video": "videoplayback",
+      "start": 656.2,
+      "end": 676.02,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "tv",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Me he pasado de la raya, pero si no le cuento la verdad se pone peor.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Joder, los mojitos con hojas de lechuga."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé lo que viene, pero no voy a caer en su juego.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Hostia, que ahí conocía y zas con Borja."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le he dado un tema, ahora tiene que escucharlo.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Y espérate, que dicen que el local lo van a convertir en un locutorio."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el macho, aunque me sienta mal.",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "Tócate los cojones, el chiripas en un locutorio."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Lo único que quiero es que me escuche, aunque sea solo un segundo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "A ver, Joseba, que estoy pensando una cosa."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Sabe que no va a pillar nada, así que me guardo mi respuesta.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "No, Borja, no, que te veo venir, ¿eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No voy a pagar por sus tonterías, ni siquiera si se lo pide.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Yo no pago ninguna multa."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que me escuche, porque esta vez no puedo seguir mintiendo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "A ver, Joseba, por favor, tú no."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Ha llegado el momento, pero no sé si está preparado.",
+        "action": "read",
+        "target": "mensaje",
+        "emotion": "neutral",
+        "speech": "Nosotros."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se lo voy a dejar claro, aunque sepa que no va a cambiar nada.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Que no, Borja, que no."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 65,
+      "video": "videoplayback",
+      "start": 676.12,
+      "end": 695.2,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "tv",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le quiero dar una sorpresa, pero me pone nervioso.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Joseba, ¿quieres que nuestra juventud desaparezca?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero meterlo en un lío, pero me da miedo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Que nuestro pasado sea un recuerdo sin más."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se está metiendo en algo, pero no me lo creo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Hombre, mirándolo así, la verdad que me hace daño hasta luego."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que me he liado, pero pretendo seguir adelante.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Pues claro, Joseba, claro."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Meto la pata, pero aún puedo salvarme.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Mira, además, 5.000 euros no son tan difíciles de conseguir."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le pregunto por el plazo, porque ya no aguanto.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Hasta cuándo hay de plazo para pagar?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que quiere es meterse en problemas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Hasta el viernes."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le doy la fecha, pero sabe que no la cumplirá.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Sí, tres días."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Es un caso perdido, pero le doy tiempo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Dentro de tres días."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he jodido, pero actúo como si nada.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Para Joseba ese es un problema."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 66,
+      "video": "videoplayback",
+      "start": 695.2,
+      "end": 699.28,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "camiseta",
+        "cartón"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando vueltas sin parar, pero no sé cómo salir.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué tal?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está otra vez con sus tonterías, mejor lo corto.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 67,
+      "video": "videoplayback",
+      "start": 699.28,
+      "end": 701.92,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "carton"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando tiempo para que no se dé cuenta de que se equivoca.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "No, sí, las camisetas están bien."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya está, ¿qué más da? La tengo pillada con esa excusa.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Pues ya está."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 68,
+      "video": "videoplayback",
+      "start": 701.92,
+      "end": 743.46,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "cubierta de cama"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado follando con la cámara, ahora le echo la bronca.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Lo único, la parte de atrás, ¿qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Parece que se ha olvidado de cómo funciona una webcam, voy a meterle un palo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Tu cara y tu número de móvil?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que me he visto en una web de tetas, esto es un desastre total.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "A ver, ver yo sé por si la gente no sabe dónde hacer el donativo pues me llama y listo además por los 1500 euros que me han costado las camisetas nos las hacían por las dos caras 1500 euros tras gastado ya estamos ya estamos escatimando esfuerzo y dinero lo que no se puede es remar en una dirección mientras tu compañero reman la otra que no se puede que no yo se va ya está subido este vídeo youtube la peta dale dale que quiero verlo ya hola amigos de basauri hola amigos del mundo en general queremos sensibilizaros de un asunto muy grave grave el cierre del chiripas os parecerá una cosa banal banal pero sabéis imagado alguna vez un mundo sin el chiripas?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 69,
+      "video": "videoplayback",
+      "start": 750.88,
+      "end": 777.56,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "tv",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y si esto se sale de control?",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "No queremos eso, ¿verdad?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que te has liado otra vez.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Claro que no, Borja."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que parecer un visionario, aunque sea falso.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Queremos un mundo con el chiripas, un mundo que ya conocemos y que nos gusta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que nadie me descubra follando con mis propios principios.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Por un mundo mejor ahora y siempre."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y si esto se pone demasiado serio?",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¡Salvemos el Chiripas!"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le he dado tiempo suficiente para meterse en más líos.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Free Chirip."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pero si no se calla, se lo voy a hacer pagar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Sí, free."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No quiero que se vaya de madre.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "De free, de libre."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "¿Se da cuenta de lo absurdo que es?",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Eh, ¿eh?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 70,
+      "video": "videoplayback",
+      "start": 778.28,
+      "end": 793.84,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "laptop",
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da igual que se vaya a liar, solo quiere meterse.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué te parece?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que no se haya dado cuenta de lo malo que es.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué te parece?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo mínimo que puede hacer es reconocer que se pasa de la raya.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Está bien, está bien."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le recuerda que está metido hasta el cuello.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "defensive",
+        "speech": "Lo único que... ¿Qué pinta ahí la Sabrina?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Saca conclusiones rápidas, ya sabe que no tiene sentido.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Sabrina."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se siente pillado, pero trata de justificarlo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Vale, vale."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Pensaba que era un mensaje normal, pero ahora se da cuenta.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "No es We Are The World."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Miente para cubrirse, aunque sabe que no sirve de nada.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Vale."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intenta darle valor al asunto, aunque sea absurdo.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Pero yo creo que para sensibilizar a la gente del barrio está bastante bien."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se cansa de sus excusas, directo al grano.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Tú crees que por un anuncio en eBay funcionará?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 71,
+      "video": "videoplayback",
+      "start": 793.94,
+      "end": 805.32,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "libro",
+        "laptop"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando un ejemplo de cómo se hace, pero solo para meterme en más problemas.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "A ver, Joseba, ¿qué es lo que hacen ahora todos los famosos?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sigo explicándole como si fuera algo normal, pero ya sé que se lo tomará a la ligera.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Subastan una cena con ellos y la gente puja ahí a lo loco."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que veo es que se lo está tomando demasiado en serio.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "A lo loco."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la guinda del pastel, pero con ironía porque sé que no lo pillará.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Pero vamos a ver, vamos a ver."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que he dado en el clavo, pero no sé si me lo creo yo mismo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he metido en un lío, no sé si me saldré de aquí.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento buscar una salida, pero solo consigo complicarme más.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "¿Qué te crees?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo la bronca directamente, sin rodeos, porque eso es lo que merece.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "¿Un famoso ahora?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le planto un golpe bajo con un nombre que no tiene ninguna relación con lo dicho.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo agua fría con un dato absurdo y totalmente alejado del contexto.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "¿George Clooney?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 72,
+      "video": "videoplayback",
+      "start": 806.18,
+      "end": 821.52,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "laptop",
+        "libro"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le meto la bronca directamente.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Quién va a pagar por cenar contigo, Borja?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Trato de parecer calmado pero se nota mi nerviosismo.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "A ver, Joseba, ten un poco de paciencia, por favor, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento sonar optimista aunque sepa que no es cierto.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ya verás como alguna chica acaba pujando."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Repite la pregunta porque no sé cómo responder.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Lo ves?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Vuelvo a preguntarlo porque no estoy seguro de lo que pasa.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Lo ves?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Parece que algo ha cambiado, pero no entiendo qué.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "Ya ha pujado alguien."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo la cuerda y le pongo la cifra.",
+        "action": "check_phone",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "100 euros paga por cenar conmigo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sorpresa mezclada con desconcierto.",
+        "action": "check_phone",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Miro la cámara como si fuera una prueba de suerte.",
+        "action": "look_at_camera",
+        "target": "cámara",
+        "emotion": "excited",
+        "speech": "Flipa, ¿quién será la desesperada que paga por cenar conmigo?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 73,
+      "video": "videoplayback",
+      "start": 821.54,
+      "end": 834.4,
+      "location": "comedor",
+      "characters": [
+        "Padre",
+        "Borja",
+        "Joseba",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Quiero hacer algo romántico, pero solo porque me da la gana.",
+        "action": "gesticulate",
+        "target": "padre",
+        "emotion": "smug",
+        "speech": "Esta es la única manera que se me ha ocurrido para que tú y yo cenemos alguna vez juntos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pensé que era una idea original, pero ahora parece una tontería.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Qué estaba pensando yo?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le pongo más dinero, seguro acepta ver una peli conmigo.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "defensive",
+        "speech": "Que si te doy 100 euros más,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que se quede con esa oferta, porque yo ya no aguanto más.",
+        "action": "point_at",
+        "target": "padre",
+        "emotion": "annoyed",
+        "speech": "igual ves una película conmigo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 74,
+      "video": "videoplayback",
+      "start": 835.32,
+      "end": 867.02,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "He conseguido esos 200, aunque me quedo con la parte buena.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "200 euros me dio al final."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La peli era muy plana, pero al menos me ha dado algo.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "Que la peli era del oeste y menudo tostón."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora tengo que gastarlo todo para abrir el chiripas.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Eso sí, ahora a contar el dinerín y a reabrir el chiripas por todo lo alto."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que tengo suficiente para empezar.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "neutral",
+        "speech": "Venga, vamos a contar."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pienso que alcanza para empezar.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "neutral",
+        "speech": "Que yo creo que hay de sobra."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado en un momento malo.",
+        "action": "check_phone",
+        "target": "room",
+        "emotion": "annoyed",
+        "speech": "20quí?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No entiendo nada, parece que no tiene idea.",
+        "action": "check_phone",
+        "target": "room",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No se lo cree ni él, pero le doy la oportunidad.",
+        "action": "check_phone",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Que va, que va, que no Que con esto no llega ni por el forro Toma, toma"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que no es suficiente, pero intentaré lo imposible.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "Que me veo que en dos días entro al chiripas Y solo hay ordenadores y bolsas de gusanitos Pues yo no sé qué más hacer, tío Que es mañana, que no nos queda tiempo Borja, yo lo voy a intentar hasta el final Aunque sea me voy casa por casa pid pidiendo... ¡Por favor,"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que probar algo, aunque sea casa por casa.",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Joseba, casa por casa!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 75,
+      "video": "videoplayback",
+      "start": 867.02,
+      "end": 878.08,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Pero qué coño hace esta tía?",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "annoyed",
+        "speech": "¿Pero tú pareces tonto o qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espera, ¿qué? No me jodas.",
+        "action": "sit",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Que así no te van a dar ni dos euros en toda la tarde."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "¿Y ahora qué? ¿Le da calorcitos?",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "¿Y ahora qué? ¿Le da calorcitos?",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Siempre lo mismo, se pone a hacer el valiente.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué pasa?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que hace es meterse en líos.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Yo por lo menos lo intento."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Este tipo no tiene ni idea.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "tired",
+        "speech": "Tú ya veo lo que haces."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿En serio? ¿Por qué se lo dice?",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "Venga, anda."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Ahora se me mete en casa?",
+        "action": "point_at",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "¿Se piensa el Joseba es que me voy a rendir así de fácil?"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "¿Y yo qué hago aquí?",
+        "action": "read",
+        "target": "none",
+        "emotion": "confused",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¡Joder! Me he liado.",
+        "action": "point_at",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Pues de eso nada."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 76,
+      "video": "videoplayback",
+      "start": 878.22,
+      "end": 880.94,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pienso que soy un genio, pero solo porque no sé que estoy metido en un lío.",
+        "action": "gesticulate",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Porque tengo el plan perfecto para doblar todo el dinero."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 77,
+      "video": "videoplayback",
+      "start": 880.94,
+      "end": 883.0,
+      "location": "comedor",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "mesa",
+        "bebida",
+        "cartas",
+        "juego de cartas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pensé que era mi noche, pero parece que hoy toca jugar con los demás.",
+        "action": "sit",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "Tómale pareja de reyes y ases."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 78,
+      "video": "videoplayback",
+      "start": 884.08,
+      "end": 891.26,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "mesa",
+        "bebida",
+        "cartas",
+        "juego de cartas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le quiero hacer creer que soy un jefe importante, pero solo soy un pobre diablo.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "¡Todo para mí!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué coño me pregunta si soy yo? Es evidente que no me creo ni yo.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¡Escoba!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que meterme en esta conversación aunque sea por la fuerza, no puedo quedarme callado.",
+        "action": "stand",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "¿Cómo que escoba, tío?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya sé que me están pillando, pero no puedo admitirlo, me da vergüenza.",
+        "action": "sigh",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Cómo que escoba?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Si sigue así se va a liar, tiene que parar antes de que se vaya más lejos.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Anda, que no van a venir bien estos 2000 euros."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 79,
+      "video": "videoplayback",
+      "start": 891.32,
+      "end": 898.54,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le estoy dando vueltas al fallo del partido como si fuera un drama.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Que no controlaba muy bien el juego."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy repitiendo el mismo discurso porque no sé cómo terminarlo.",
+        "action": "sit",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Pase, pase."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero dejar de hablar sobre el tema pero no puedo, es adictivo.",
+        "action": "sit",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Pero bueno, da igual."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he pillado, le cuento el final del partido como si fuera un thriller.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Si lo del chiripas ya lo dábamos por perdido."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 80,
+      "video": "videoplayback",
+      "start": 898.54,
+      "end": 901.06,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he metido la pata con el papá, pero no me da tiempo a explicarme.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Y eso?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No sé cómo meterme en más problemas con el tema del padre.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Y eso?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está bien, se lo tiene que haber dicho directo.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "La talegada, padre."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 81,
+      "video": "videoplayback",
+      "start": 901.06,
+      "end": 905.26,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "mesa",
+        "lamp"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da tiempo a hacerse el afectuoso antes de pillarle en falta.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "La gente que se ha animado a donar, billetes de 5, de 10, de 20."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 82,
+      "video": "videoplayback",
+      "start": 905.26,
+      "end": 909.68,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando tiempo para que se dé cuenta de que se pasa.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "tired",
+        "speech": "Ha habido una vieja que me ha dado uno de 50 y me ha pedido dos besos, lo digo más."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que me he quedado con la boca abierta.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué bien, no?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 83,
+      "video": "videoplayback",
+      "start": 909.8,
+      "end": 912.96,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado con la guardia bajada, ahora le pongo la guinda.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Claro, entre esto y lo que teníamos antes, ¡ya está!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 84,
+      "video": "videoplayback",
+      "start": 913.16,
+      "end": 915.02,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Ya he caído, no tiene remedio.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "tired",
+        "speech": "Sí, ya está."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "¿Y ahora qué? Se lo tiene que pagar.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Dónde está el dinero?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pues claro, si no lo trae, se lo cargo a él.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "defensive",
+        "speech": "¿Lo has traído?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 85,
+      "video": "videoplayback",
+      "start": 915.08,
+      "end": 917.6,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pues ya me he cargado la vergüenza, solo queda esperar a que me eche de casa.",
+        "action": "sigh",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "Toma, toma la liada."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le he dado el coño a mi madre, ahora tiene que verme la cara.",
+        "action": "sigh",
+        "target": "padre",
+        "emotion": "nervous",
+        "speech": "La liada, padre."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 86,
+      "video": "videoplayback",
+      "start": 917.66,
+      "end": 924.28,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Quiero demostrar que soy capaz, aunque sea solo para mí.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Mira, que casi mejor dame esto, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si no lo hago yo, parece que no valgo nada.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Y ya lo junto yo con lo mío, que ya lo bajo al Chiripas yo, ¿vale?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le da igual, seguirá metiéndose en líos.",
+        "action": "idle",
+        "target": "room",
+        "emotion": "deadpan",
+        "speech": "Vale."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 87,
+      "video": "videoplayback",
+      "start": 925.32,
+      "end": 947.12,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¡Mierda! Me he metido en un lío de mierda.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¡Qué bajón, qué bajón!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Cómo coño se me ocurre pasar por allí? Ahora me joden el plan.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Que he pasado por el Chiripas y ya estaban colgando los teléfonos en la pared y las banderas de Ecuador."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo de siempre, se le escapa algo y se pone a explicar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Vamos a ver."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No entiendo nada, parece que se lo está comiendo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No me crea ni yo, le hace perder tiempo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Vamos a ver."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y qué? ¿Es que no me puedes creer? Joder, ¿qué te pasa?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "¿A ver qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le tiene que pillar con las manos en el saco, pero no quiere verlo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Te me han dicho que el Chiripas es un locutorio ya?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Jodí, ¿cómo se me ocurre decir esto? Ya me has pillado.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Que no, Joseba, que no."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué tengo que justificarme? Esto es un caos.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Lo que pasa es que con nuestro dinero, pues han pagado la multa."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué? ¿También me van a meter un cuerno encima?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Y con lo que les ha sobrado, han comprado unos ordenadores para darle un toque moderní la local, ¿sabes?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 88,
+      "video": "videoplayback",
+      "start": 947.16,
+      "end": 963.26,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Es que no ves que me estoy follando la situación?",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "annoyed",
+        "speech": "No entiendo nada."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le he dado un golpe bajo y se lo come con galletas.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Y el nombre?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he liado, no sé si me quiero defender o correr.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué pasa con el nombre?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que me he metido en algo, pero no sé cómo salirme.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "El nombre de los niños es un hombre."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Esto huele mal, ya lo siento, pero no puedo parar.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "es que con nuestro dinero pues han pagado la multa"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Siempre termino complicándome, pero no me da tiempo a pensar.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "y con lo que les ha sobrado han comprado unos ordenadores"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Creo que me he perdido, pero no me queda más remedio que seguir.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "para darle un toque moderní la local sabes no entiendo nada"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Parece que me están pillando en plan de coña, pero no me sale bien.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "y el nombre que pasa con el nombre el nombre borja"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no aguanto más, pero no puedo dejar de hablar.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "que ahora el chiripa lo llaman amigos de ecuador"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el machacado, aunque no sea cierto.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "joseba para atraer a las tías que el rollo latino les pone"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No puedo evitar sonar como un idiota, pero no me queda otra.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "les pone a las tías bueno si de todas formas para que me preocupo"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no sé qué decir, solo quiero acabar rápido esta charla.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "claro si el dinero lo llevaste ayer no si"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 89,
+      "video": "videoplayback",
+      "start": 964.18,
+      "end": 974.56,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "mesa",
+        "bebida",
+        "cartas",
+        "juego de cartas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le echo la culpa al azar, ya verás.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Veo tus mil euros."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que hacerme el afectuoso, pero no me pillen.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Hoy recupero."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que no me descubra, me pone nervioso.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "Hoy recupero."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo tiene claro, pero sigue jugando.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Sí?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se lo cuento todo, pero con tacto.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Pues supera esto."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le pongo la guinda, pero solo hasta cierto punto.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Full de reyes, ases."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le doy el golpe final, ya se lo merece.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Canto las 40."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora viene la parte difícil, ¿cómo le digo que las 40?",
+        "action": "sit",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Pero cómo que las 40?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 90,
+      "video": "videoplayback",
+      "start": 974.66,
+      "end": 978.02,
+      "location": "comedor",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "mesa",
+        "cartas",
+        "bebida",
+        "cigarros"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La estoy metiendo en un lío, pero no me da tiempo a pensar.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Pero tú eres tonto, que venga, suelta."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 91,
+      "video": "videoplayback",
+      "start": 982.3,
+      "end": 993.16,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Siempre pongo en valor mi lado noble, aunque sea solo frente a la cámara.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Si hace falta ser solidarios, siempre estará Borja Pérez el primero de la fila."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora viene la parte donde nadie quiere meterse, pero yo sí.",
+        "action": "gesticulate",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "Ahora bien, una cosa es que te pidan ser solidarios y otra cosa es otra cosa."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 92,
+      "video": "videoplayback",
+      "start": 993.16,
+      "end": 1008.88,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le cuento la idea como si fuera un plan revolucionario.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "¿Eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo veo venir, ya se ha montado todo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Un calendario todos en pelotas?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pongo el toque dramático y absurdo para dar peso a mi causa.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Que sí, Joseba, para sacar dinero, dicen."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sigo con el rol de héroe desesperado, salvando aves.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Para salvar al último águila real de Basauri."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le pego un empuje emotivo, como si fuera una misión planetaria.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "excited",
+        "speech": "Tócate los cojones."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya estoy cansado de sus tonterías, directo al grano.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "tired",
+        "speech": "Vamos a ver qué pasa, que solo queda un águila volando por ahí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Reafirmo mi postura como si fuera algo sagrado.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "Que sí, Joseba, que está en peligro de extinción."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Busco apoyo, aunque sea falso, para justificar mi locura.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Y el calendario es en plan donativo."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ahora viene la parte donde se cae la mascarada.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Ya, pero ¿en pelotas cómo?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le corto la lata antes de que se meta más.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿A qué te refieres?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 93,
+      "video": "videoplayback",
+      "start": 1008.88,
+      "end": 1021.08,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da un golpe bajo con el tema del cuerpo, sabe que lo tiene pillado.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué pasa con ese cuerpo?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se queda pensativo, se siente atrapado pero no quiere admitirlo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué pasa con ese cuerpo?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 94,
+      "video": "videoplayback",
+      "start": 1021.2,
+      "end": 1031.24,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le pone tensión al asunto con calma.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué es?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo mínimo que puede decirse sobre el tema.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "El cuerpo, digo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se queda confundido porque no entiende la metáfora.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué pasa con ese cuerpo?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le da un toque de humor crudo para sacarlo de su mundo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Joder, Borja, que la hora está Vladimir."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Repite la misma idea porque no quiere perder la conexión.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Mira cómo está Vladimir."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Parece molesto por la falta de atención de Borja.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Insiste por la misma razón: no quiere que Borja se vaya.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Dice lo primero que se le ocurre sin pensarlo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Está en Cachas."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Saca conclusiones rápidas sin dar explicaciones.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Bueno, pero... El Abdulac, que mide dos metros."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Termina con un tono definitivo y despectivo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "El negro."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 95,
+      "video": "videoplayback",
+      "start": 1031.9,
+      "end": 1043.52,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "webcam",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado follando con la tía del trabajo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Ese sí que es tableta chocolate del Negro del bueno."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se ha metido en líos.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Y los tres rumanos de la hormigonera?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No entiendo nada, ¿qué coño pasa?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "confused",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando vueltas a lo que ha hecho.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Y tú dónde vas?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pero ¿qué demonios ha pasado aquí?",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Ah?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Se me ha ido la cabeza, no puedo creerlo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Nos ha jodido."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 96,
+      "video": "videoplayback",
+      "start": 1043.72,
+      "end": 1061.22,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Estoy follando con mi propia vergüenza.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Todo el día vigas para arriba, ladrillos para abajo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pongo actitud porque no sé hacer nada más.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Así también me pongo yo cachas."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que no soy cachas, pero así me siento.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "tired",
+        "speech": "Aunque, ojo, igual cachas no estoy."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento convencerme de que algo funciona, aunque sea mentira.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Pero el fondo lo tengo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Le echo la culpa a todo menos a mí mismo.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tiene razón, pero prefiero seguir mintiendo.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Se lo tiene que decir ya, sino se queda atrapado.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "No lo soporto cuando se jode a sí mismo.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Yo no noto mucho fondo ahí, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero creer que lo tengo, pero no sé si es cierto.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "A ver, Joseba, el músculo lo tengo por dentro, lo tengo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 97,
+      "video": "videoplayback",
+      "start": 1061.4,
+      "end": 1064.02,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tiene razón, pero prefiero meterme en líos antes que reconocer que me he equivocado.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Vale, igual sí que es verdad que hace falta definirlo un poco."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 98,
+      "video": "videoplayback",
+      "start": 1064.2,
+      "end": 1065.72,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tengo tiempo para arreglarlo, aunque sea con mentiras.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Pero todavía me quedan cuatro días."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 99,
+      "video": "videoplayback",
+      "start": 1065.82,
+      "end": 1071.82,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Padre"
+      ],
+      "objects": [
+        "sofa",
+        "luz de pie",
+        "pantalla de tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dicho que me sobra tiempo y ya me lo pone en bandeja.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Enerte cachas en cuatro días de ellos se va de sus cuatro días me sobran dos paso mañana estoy como mea"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 100,
+      "video": "videoplayback",
+      "start": 1072.22,
+      "end": 1096.16,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pero si he estado haciendo ejercicio, no puedo estar mal.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "principal es un cacho a la con congredos la con congredos mis cojones que aquí"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que demostrar que estoy motivado, aunque sea con excusas.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "aquí hay seis abdominales pidiendo salir a gritos vamos"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué no me creerá? No sé explicarlo, pero necesito tiempo.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "de cambio de campo ya vale."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le doy un toque directo, no pierdo el tiempo con sus tonterías.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Cómo que ya?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No puedo admitir que no he hecho nada, así que busco una excusa.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Que no quiero forzar la máquina, Joseba."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sigue con el tema, pero no quiere meterse en líos. Le da un poco de margen.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Mañana sigo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento cambiar de tema, porque no aguanto más esta situación.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Pero, ¿qué dices?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que veo es que no ha hecho casi nada, así que le bajo la persiana.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Si has hecho cuatro abdominales y dos flexiones solo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Necesito hacer algo positivo, aunque sea para distraerme de la realidad.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "smug",
+        "speech": "Joseba, que luego nos vamos al Chiripas a echar unos bailes."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero saber si se lo creo o no, pero prefiero no enfrentarme ahora.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué es lo que más define?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 101,
+      "video": "videoplayback",
+      "start": 1096.16,
+      "end": 1107.4,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "He estado muy callado porque sé que me jode, pero me da igual.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Que lo he visto en fama."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le recuerdo que cada día que pasa es peor, pero no quiere escuchar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Bueno, tú haz lo que quieras, pero te queda poco tiempo, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sé que me estoy metiendo en líos, pero prefiero seguir así.",
+        "action": "sit",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "Eso es verdad."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "No quiero meterme, pero noto que algo huele a podrido.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "confused",
+        "speech": "Las cosas como son."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le pongo cara a la madre, me pierdo, así que mejor hacerlo por webcam.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "smug",
+        "speech": "Con solo tres días por delante, pues igual no me viene mal echar mano de algún truquillo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 102,
+      "video": "videoplayback",
+      "start": 1108.44,
+      "end": 1117.54,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "tv",
+        "velas",
+        "periodico",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le voy a pillar con las manos en el fuego.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Esto qué es?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ahora sí que me he metido en un lío.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué es esto?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando un toque de realidad.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Qué?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pues claro, tiene que ser algo grave.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "¿Para meterte hormonas en el cuerpo?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le cuento la verdad se va a liar todo.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Sí, Joseba, perfecto."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que seguir mintiendo aunque me pille en la liga.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ahí, para musculada, para hacerme musculoso, ¿eh?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se está metiendo en problemas.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "tired",
+        "speech": "A ver, Borja, que las hormonas no son buenas."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le echo la percha antes de que se vaya más lejos.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "No habrás tomado alguna, ¿no?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 103,
+      "video": "videoplayback",
+      "start": 1117.84,
+      "end": 1120.22,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué? No sé si quiero esto o aquello.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Qué voy a tomar, hombre?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pues ya me he liado, no puedo seguir negando.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "Que no, no."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le da vueltas a lo mismo, mejor lo corto.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Seguro?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 104,
+      "video": "videoplayback",
+      "start": 1120.22,
+      "end": 1122.48,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "tv",
+        "botella"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado la última, ahora tiene que elegir entre seguir aguantándome o meterse conmigo.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Sí, sí, sí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Mierda, ya lo he dicho, no puedo retractarme ahora, ¿qué hago?",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "defensive",
+        "speech": "Que no los cojones."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 105,
+      "video": "videoplayback",
+      "start": 1122.48,
+      "end": 1130.48,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Me he pasado de dosis y ahora me siento como un imbécil.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Ocho me he metido en el desayuno entre Madalena y Madalena."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pensaba que era un plan seguro, pero ahora me da vergüenza.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Que en el prospecto ponían dos al día."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y quién me iba a decir que esto iba a terminar así?",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "No te jode."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo la sensación de haberme liado más de lo que pensaba.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Dos al día si tienes todo el verano por delante."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 106,
+      "video": "videoplayback",
+      "start": 1130.5,
+      "end": 1132.3,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado follando con la prima de su madre.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Pues menos mal que no has probado ninguna de estas."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 107,
+      "video": "videoplayback",
+      "start": 1132.52,
+      "end": 1135.02,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le voy a liar un poco más para ver si se da cuenta.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Porque si te metes hormona ya sabes lo que pasa, ¿no?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "No sé qué coño quiere decir, pero me tiene pillado.",
+        "action": "look_at_camera",
+        "target": "room",
+        "emotion": "nervous",
+        "speech": "¿Qué pasa?"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 108,
+      "video": "videoplayback",
+      "start": 1135.22,
+      "end": 1145.9,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "botella",
+        "webcam",
+        "sofa"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le echo un cable con un chiste pesado y espero que se ría antes de meterse en más problemas.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Pero no siempre, ¿eh?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Lo he entendido, pero no me hace gracia. Mejor cambio de tema rápido.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "No siempre."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que se vaya sin hacer más preguntas. Me siento pillado.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ah, bueno."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 109,
+      "video": "videoplayback",
+      "start": 1145.94,
+      "end": 1154.4,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "coca cola can",
+        "botella"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da un palo por meterse con el alcohol.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Si tomas más de dos."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo bajo directo, no quiero complicaciones.",
+        "action": "sigh",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Se convierte lo que es una mandarina en una almendra pequeña."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Quiero probar hasta cuándo aguanta.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¿Y si tomas ocho?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ni siquiera le doy tiempo a pensar.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "Ni un pistacho."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 110,
+      "video": "videoplayback",
+      "start": 1154.62,
+      "end": 1169.86,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "guitar"
+      ]
+    },
+    "turns": []
+  },
+  {
+    "meta": {
+      "scene_id": 111,
+      "video": "videoplayback",
+      "start": 1169.98,
+      "end": 1174.7,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "guitar",
+        "magazine",
+        "lamp"
+      ]
+    },
+    "turns": []
+  },
+  {
+    "meta": {
+      "scene_id": 112,
+      "video": "videoplayback",
+      "start": 1174.7,
+      "end": 1178.52,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "guitar",
+        "magazine",
+        "lamp"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado la clave y ahora se la pone en bandeja, ¿qué coño hago?",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Vamos, eso mismo dije yo cuando me propusieron la idea."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Lo tiene todo controlado, solo espera ver cómo se desmorona.",
+        "action": "sit",
+        "target": "room",
+        "emotion": "smug",
+        "speech": "A tope con el águila ese."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya lo pillaré al primer error, no me jode con sus manías.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "A tope."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 113,
+      "video": "videoplayback",
+      "start": 1178.52,
+      "end": 1181.88,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "guitar",
+        "magazine",
+        "lamp"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le pide cinco porque quiere hacerse con todos los que pueda.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Resérvame, por favor, cinco ejemplares que quiero uno para todas mis amigas."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 114,
+      "video": "videoplayback",
+      "start": 1181.9,
+      "end": 1183.28,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "guitar",
+        "mesa",
+        "magazine"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Ya sé que se va a liar, pero le doy tiempo.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "No, que tampoco hace falta."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tiene que hacerse el interesante, pero ya está claro.",
+        "action": "sit",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Sí, sí, espera."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 115,
+      "video": "videoplayback",
+      "start": 1183.28,
+      "end": 1187.98,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "sofa",
+        "guitar",
+        "magazine"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le da vueltas a algo que no quiere decir directamente.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Además, yo soy la típica que le gusta hacerse una camiseta con la foto impresa y llevarla puesta un mes."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 116,
+      "video": "videoplayback",
+      "start": 1188.1,
+      "end": 1211.06,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Padre",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "ventana",
+        "cortinas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Tengo que parecer cool aunque esté metido hasta las cejas.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "En la vida, cuando tienes un problema, hay dos caminos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Sigo intentando justificar mi plan absurdo como si fuera normal.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "El de Josebas, que es buscar soluciones."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy buscando apoyo donde no debería, pero no puedo dejar de fingir.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Y el que tenemos Marda Cascos y yo, que es acabar con el problema."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Miento sobre todo, pero necesito que nadie se dé cuenta.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "defensive",
+        "speech": "Suele pasar por esa zona de ahí, por encima del parque."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento seguir actuando como si tuviera control, aunque sepa que no lo tengo.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Tranquilo, hijo, tranquilo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pretendo mostrarme seguro, pero mis palabras salen torcidas.",
+        "action": "check_phone",
+        "target": "phone",
+        "emotion": "nervous",
+        "speech": "Que en cuanto le enfile, vamos, que hoy tenamos águila cumplimientos rojos."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Estoy tratando de convencerme de que mi idea es buena, aunque sea absurda.",
+        "action": "point_at",
+        "target": "window",
+        "emotion": "nervous",
+        "speech": "Mírala, mírala,, por ahí está, por ahí está, mírala."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Espero que nadie note que estoy desesperado y solo quiero salir de esta.",
+        "action": "sigh",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Espera, voy a hacer unos sonidos de atracción para que entreguen al campo de tiro."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Intento actuar como si supiera lo que hago, aunque no tenga ni idea.",
+        "action": "check_phone",
+        "target": "phone",
+        "emotion": "nervous",
+        "speech": "Vale, vale."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Lo único que veo es un chorro de locura, y ya me cansa.",
+        "action": "check_phone",
+        "target": "phone",
+        "emotion": "deadpan",
+        "speech": "¡Aaah!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 117,
+      "video": "videoplayback",
+      "start": 1211.06,
+      "end": 1221.26,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Padre",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "velas",
+        "tv",
+        "mesa"
+      ]
+    },
+    "turns": []
+  },
+  {
+    "meta": {
+      "scene_id": 118,
+      "video": "videoplayback",
+      "start": 1221.36,
+      "end": 1243.76,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "libro",
+        "revista"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Cómo coño se me ocurre meterme en ese rollo?",
+        "action": "look_at_camera",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "Y el águila, dando vueltaseltas por ahí pues nada parece ser que todo el mundo está pidiendo a gritos que borja pérez se desnude y yo no voy a mirar otro lado después imaginar perfectamente lo que hay pero qué es esto pero pero como son obreros vestidos no y con un bebé ¿Qué bebé?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿En serio me está pillando con eso?",
+        "action": "read",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "No me jodas."
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le he dado un golpe bajo y ya se lo está tragando.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Pero no decías que ibas a salir a...?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¡Mierda! Me he metido en un lío.",
+        "action": "read",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "¡Desnudo, joder!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Ya no puedo dar marcha atrás.",
+        "action": "read",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "¡Como un recién nacido, me dijeron!"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Espera, algo huele a podrido aquí.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "No sería con un recién nacido."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Qué le pasa ahora? ¿Se ha vuelto loco?",
+        "action": "sit",
+        "target": "none",
+        "emotion": "confused",
+        "speech": "¿Con un bebé?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Por qué me tiene que pillar en esta mierda?",
+        "action": "sit",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "No me jodas."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 119,
+      "video": "videoplayback",
+      "start": 1243.84,
+      "end": 1252.28,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "libro"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿De qué coño habla esta gente? No sé si estoy en la luna o qué.",
+        "action": "look_at_camera",
+        "target": "none",
+        "emotion": "confused",
+        "speech": "¡Como un recién nacido, me dijeron!"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Le he pillado en pleno trance, ahora veremos si sigue así.",
+        "action": "point_at",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿No sería con un recién nacido?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Qué tiene que ver un recién nacido con esto? Me están jodiendo.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "nervous",
+        "speech": "¡Ay!"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Ya está, ahora le pongo el grito en el cuento.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "Mira."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y qué? ¿Es que no puedo tener un momento tranquilo?",
+        "action": "look_at_camera",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "¡Ay!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 120,
+      "video": "videoplayback",
+      "start": 1252.64,
+      "end": 1254.42,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "revista"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le estoy dando un palo por meterse con la revista.",
+        "action": "gesticulate",
+        "target": "borja",
+        "emotion": "annoyed",
+        "speech": "En todas."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 121,
+      "video": "videoplayback",
+      "start": 1254.68,
+      "end": 1256.64,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "revista"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "¿Ya lo he pillado?",
+        "action": "look_at_camera",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "¡Joder!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 122,
+      "video": "videoplayback",
+      "start": 1259.68,
+      "end": 1263.94,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "libro",
+        "cama",
+        "calendario"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La pobreza me está follando, ¿qué hago con esta cara?",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "¡Toma cagada!"
+      },
+      {
+        "speaker": "Veronica",
+        "think": "¿Por qué se lo dice a su webcam? Es vergüenza ajena.",
+        "action": "read",
+        "target": "nothing",
+        "emotion": "annoyed",
+        "speech": "¡Toma cagada!"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Si le cuento lo del calendario, me jode el día.",
+        "action": "check_phone",
+        "target": "phone",
+        "emotion": "defensive",
+        "speech": "¡Que encima se me ve medio huevo!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 123,
+      "video": "videoplayback",
+      "start": 1264.7,
+      "end": 1269.12,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba"
+      ],
+      "objects": [
+        "sofa",
+        "libro"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Joseba",
+        "think": "Le da igual, ya lo tiene visto.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Lo único?"
+      },
+      {
+        "speaker": "Joseba",
+        "think": "Pregunto por ella porque sé que se lo está follando.",
+        "action": "read",
+        "target": "borja",
+        "emotion": "deadpan",
+        "speech": "¿Y Verónica qué?"
+      },
+      {
+        "speaker": "Borja",
+        "think": "Miento como si tuviera un plan, pero solo quiero que no lo sepa.",
+        "action": "sit",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Va, no te preocupes."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Tengo que meterme en algo, aunque sea por culpa.",
+        "action": "gesticulate",
+        "target": "joseba",
+        "emotion": "nervous",
+        "speech": "Ya me encargo yo de que no lo vea."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 124,
+      "video": "videoplayback",
+      "start": 1274.88,
+      "end": 1279.84,
+      "location": "habitacion",
+      "characters": [
+        "Borja"
+      ],
+      "objects": [
+        "cama",
+        "webcam"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Pues sí, me he liado parda.",
+        "action": "look_at_camera",
+        "target": "webcam",
+        "emotion": "nervous",
+        "speech": "Toma, que lo veo."
+      },
+      {
+        "speaker": "Borja",
+        "think": "¿Y ahora qué? Me han pillado.",
+        "action": "sigh",
+        "target": "none",
+        "emotion": "defensive",
+        "speech": "Que ya está aquí el ridiculazo padre."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Le estoy dando un ultimátum.",
+        "action": "read",
+        "target": "phone",
+        "emotion": "annoyed",
+        "speech": "De ridículo nada, Borja."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 125,
+      "video": "videoplayback",
+      "start": 1279.84,
+      "end": 1282.36,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "mesa",
+        "tv",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le gusta presumir de valentía, pero solo se atreve a mostrar lo que quiere ver.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "El más valiente de todos."
+      },
+      {
+        "speaker": "Veronica",
+        "think": "Sabe que no es tan valiente como dice, pero sigue jugando al héroe.",
+        "action": "sit",
+        "target": "borja",
+        "emotion": "smug",
+        "speech": "Que muestras tu cuerpo sin miedo."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 126,
+      "video": "videoplayback",
+      "start": 1282.38,
+      "end": 1284.16,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Veronica"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado el visto bueno a mi drama.",
+        "action": "sit",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "Sí, eso es."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Repetir para hacer creer que estoy metido.",
+        "action": "sit",
+        "target": "verónica",
+        "emotion": "smug",
+        "speech": "Eso mismo, sí, sí."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 127,
+      "video": "videoplayback",
+      "start": 1284.16,
+      "end": 1289.78,
+      "location": "salon",
+      "characters": [
+        "Veronica",
+        "Borja",
+        "Joseba",
+        "Padre"
+      ],
+      "objects": [
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Veronica",
+        "think": "Le estoy dando un toque emotivo porque sé que se siente especial.",
+        "action": "look_at_camera",
+        "target": "borja",
+        "emotion": "neutral",
+        "speech": "Que hayas hecho esto por el águila de Basauri, no sabes lo importante que es para mí."
+      },
+      {
+        "speaker": "Borja",
+        "think": "Pensé que era un plan seguro, pero ya veo que todo sale mal.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "nervous",
+        "speech": "Hago esto y lo cago a fuera."
+      },
+      {
+        "speaker": "Borja",
+        "think": "La situación se complica, ¿qué coño he hecho?",
+        "action": "point_at",
+        "target": "veronica",
+        "emotion": "neutral",
+        "speech": "¡Hijo, aquí está el bicho!"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 128,
+      "video": "videoplayback",
+      "start": 1289.94,
+      "end": 1291.78,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he metido tres tiros entre pecho y espalda.",
+        "action": "sigh",
+        "target": "joseba",
+        "emotion": "defensive",
+        "speech": "Le he metido tres tiros entre pecho y espalda."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 129,
+      "video": "videoplayback",
+      "start": 1291.88,
+      "end": 1295.38,
+      "location": "salon",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "sofa",
+        "velas",
+        "tv"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "Le he dado un susto de muerte, ya veremos si se recupera.",
+        "action": "sigh",
+        "target": "verónica",
+        "emotion": "nervous",
+        "speech": "Pero si eso es... Calla, calla, que todavía respira el mech, cabrón."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "scene_id": 130,
+      "video": "videoplayback",
+      "start": 1295.74,
+      "end": 1297.66,
+      "location": "habitacion",
+      "characters": [
+        "Borja",
+        "Joseba",
+        "Veronica",
+        "Padre"
+      ],
+      "objects": [
+        "cama",
+        "webcam",
+        "sofa",
+        "velas"
+      ]
+    },
+    "turns": [
+      {
+        "speaker": "Borja",
+        "think": "La tengo en el bote con ese zapato, voy a hacerla creer que me lo he comprado ayer.",
+        "action": "gesticulate",
+        "target": "veronica",
+        "emotion": "smug",
+        "speech": "Trae un zapato, trae un zapato que lo remato."
+      }
+    ]
+  }
+]
