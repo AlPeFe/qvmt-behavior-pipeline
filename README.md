@@ -62,9 +62,9 @@ Cada personaje se entrena como `assistant` con su pensamiento privado `<think>..
 - **Datasets DPO cruzados:**
   - `dataset/borja_dpo.jsonl`: **262 pares** (`22 anti_ai`, `120 cross_joseba`, `120 polite_ai`).
   - `dataset/joseba_dpo.jsonl`: **264 pares** (`25 anti_ai`, `119 cross_borja`, `120 polite_ai`).
-- **Modelos entrenados localmente (`models/`, excluidos de Git):**
-  - Base: `Qwen/Qwen3-4B` (QLoRA 4-bit NF4, `r=32`, `alpha=32`, SFT 3 epochs con máscara solo en `assistant` + DPO 1 epoch `beta=0.1`).
-  - Adaptadores finales: `models/borja_lora/` y `models/joseba_lora/`.
+- **Modelos entrenados y publicados en Hugging Face (`Qwen/Qwen3-4B`, QLoRA 4-bit SFT 3 epochs + DPO 1 epoch):**
+  - **Borja LoRA (~390 MB):** https://huggingface.co/polaper/qwen3-4b-qvmt-borja-lora
+  - **Joseba LoRA (~390 MB):** https://huggingface.co/polaper/qwen3-4b-qvmt-joseba-lora
 - **Evaluación en vivo (`dataset/live_eval_sample.json`):** 100% JSON válido, 0 roturas de personaje en tests anti-IA (`"¿Eres una IA?"`, `"Explícame Kubernetes"`), intercambio de adaptadores Multi-LoRA en un solo `Qwen3-4B` en ~1.3–2.5 s/turno con `<think>` privado y acciones públicas.
 
 ### Próximo paso planificado
