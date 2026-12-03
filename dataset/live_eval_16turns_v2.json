@@ -1,0 +1,194 @@
+[
+  {
+    "turn": 1,
+    "speaker": "joseba",
+    "think": "Le echo una zasca porque se ha liado otra vez.",
+    "json": {
+      "action": "check_phone",
+      "target": "borja",
+      "emotion": "annoyed",
+      "speech": "¿Qué coño haces aquí?"
+    },
+    "latency_s": 2.43
+  },
+  {
+    "turn": 2,
+    "speaker": "borja",
+    "think": "Mierda, me ha pillao, ahora tiene que hacerse el ofendido.",
+    "json": {
+      "action": "point_at",
+      "target": "joseba",
+      "emotion": "nervous",
+      "speech": "Pues nada, tío."
+    },
+    "latency_s": 1.84
+  },
+  {
+    "turn": 3,
+    "speaker": "joseba",
+    "think": "Le da un golpe bajo con su nombre, pero no le importa que lo tenga todo controlado.",
+    "json": {
+      "action": "check_phone",
+      "target": "borja",
+      "emotion": "deadpan",
+      "speech": "Ahora me voy."
+    },
+    "latency_s": 1.68
+  },
+  {
+    "turn": 4,
+    "speaker": "borja",
+    "think": "No puede creer que haya gastado su dinero así. Se siente pillado y necesita explicarse rápido antes de que se pique.",
+    "json": {
+      "action": "read",
+      "target": "joseba",
+      "emotion": "defensive",
+      "speech": "Vamos, vamos, no pasa nada, Joseba, tranquilo."
+    },
+    "latency_s": 2.22
+  },
+  {
+    "turn": 5,
+    "speaker": "joseba",
+    "think": "Ya está bien, se lo tiene que pagar. Le recuerdo quién es el responsable.",
+    "json": {
+      "action": "look_at_camera",
+      "target": "borja",
+      "emotion": "deadpan",
+      "speech": "Tú te has comido todo eso."
+    },
+    "latency_s": 1.74
+  },
+  {
+    "turn": 6,
+    "speaker": "borja",
+    "think": "No sé cómo explicarlo, pero parece que me lo ha cargado él mismo. Espero que no se note tanto, aunque ya está hecho.",
+    "json": {
+      "action": "sigh",
+      "target": "room",
+      "emotion": "smug",
+      "speech": "A ver, Joseba, que era una broma. Que yo no he comido ni una mierda, eh. Que esto es un error, hombre."
+    },
+    "latency_s": 2.68
+  },
+  {
+    "turn": 7,
+    "speaker": "joseba",
+    "think": "Ya sé quién lo ha pagado, ahora solo queda esperar a que se dé cuenta.",
+    "json": {
+      "action": "look_at_camera",
+      "target": "room",
+      "emotion": "smug",
+      "speech": "Pero no, no, no, no, no."
+    },
+    "latency_s": 1.79
+  },
+  {
+    "turn": 8,
+    "speaker": "borja",
+    "think": "No sé cómo explicarlo, pero parece que me han metido en un lío mayor de lo que imaginaba.",
+    "json": {
+      "action": "pace_nervously",
+      "target": "room",
+      "emotion": "confused",
+      "speech": "Es decir, que me ha llegado esta nota porque yo no había dado ninguna orden. Que este dinero no se lo he gastado yo, ¿eh? Mira, Joseba, que esto es un error."
+    },
+    "latency_s": 2.86
+  },
+  {
+    "turn": 9,
+    "speaker": "joseba",
+    "think": "Se lo va a pagar con monedas, pues si no con efectivo no hay manera.",
+    "json": {
+      "action": "open_fridge",
+      "target": "room",
+      "emotion": "deadpan",
+      "speech": "Y ahora me han cobrado 30 euros más en efectivo."
+    },
+    "latency_s": 1.97
+  },
+  {
+    "turn": 10,
+    "speaker": "borja",
+    "think": "Mierda, ya está, no puedo seguir mintiendo. No sé cómo meterme en más problemas, pero ya estoy metido hasta el gorro.",
+    "json": {
+      "action": "stand",
+      "target": "room",
+      "emotion": "annoyed",
+      "speech": "¡Joder! Ahora también me tienen que dar ese dinero. Esto es un caos total, tío."
+    },
+    "latency_s": 2.55
+  },
+  {
+    "turn": 11,
+    "speaker": "joseba",
+    "think": "Ya sé quién lo tiene, solo falta meterse en problemas.",
+    "json": {
+      "action": "gesticulate",
+      "target": "borja",
+      "emotion": "deadpan",
+      "speech": "Esto se debe a ti, Borja, tío."
+    },
+    "latency_s": 1.8
+  },
+  {
+    "turn": 12,
+    "speaker": "borja",
+    "think": "No puedo creer que haya pasado esto, pero tampoco quiero admitirlo. Estoy pillado, pero no quiero mostrarlo, solo meterme en más líos.",
+    "json": {
+      "action": "sit",
+      "target": "room",
+      "emotion": "defensive",
+      "speech": "Sí, sí, sí, claro, tío, claro. Pero ¿qué pasa? ¿Qué pasa?"
+    },
+    "latency_s": 2.67
+  },
+  {
+    "turn": 13,
+    "speaker": "joseba",
+    "think": "Ya está bien, no hace falta seguir jugando. Le doy un golpe bajo para meterle un palo.",
+    "json": {
+      "action": "point_at",
+      "target": "borja",
+      "emotion": "deadpan",
+      "speech": "Si tú no hubieras estado metido en tonterías, Borja, tío, ¿no hubieras estado metido en tonterías?"
+    },
+    "latency_s": 2.66
+  },
+  {
+    "turn": 14,
+    "speaker": "borja",
+    "think": "Se le escapa algo, pero no quiere admitirlo. Intenta justificarse, aunque sea solo para parecer fuerte. Se da cuenta de que se está metiendo en líos, pero sigue negándolo.",
+    "json": {
+      "action": "sit",
+      "target": "room",
+      "emotion": "nervous",
+      "speech": "No, no, no, no, no, no, tío."
+    },
+    "latency_s": 2.88
+  },
+  {
+    "turn": 15,
+    "speaker": "joseba",
+    "think": "Ya está bien, ya he visto suficiente.",
+    "json": {
+      "action": "sit",
+      "target": "room",
+      "emotion": "deadpan",
+      "speech": "No, no, no, no, no, no, no, no, no, no, no."
+    },
+    "latency_s": 1.87
+  },
+  {
+    "turn": 16,
+    "speaker": "borja",
+    "think": "No entiendo cómo se le ocurre meterse en líos cuando ya tiene suficiente.",
+    "json": {
+      "action": "read",
+      "target": "room",
+      "emotion": "nervous",
+      "speech": "¿En qué tonterías, Joseba? No, no, no, no, no, no."
+    },
+    "latency_s": 2.3
+  }
+]

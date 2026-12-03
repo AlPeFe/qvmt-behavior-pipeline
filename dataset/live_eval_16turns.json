@@ -1,0 +1,189 @@
+[
+  {
+    "turn": 1,
+    "speaker": "joseba",
+    "think": "No me jodas.",
+    "json": {
+      "action": "check_phone",
+      "target": "movil",
+      "emotion": "annoyed",
+      "speech": "¿Y esto qué es?"
+    },
+    "latency_s": 2.37
+  },
+  {
+    "turn": 2,
+    "speaker": "borja",
+    "think": "",
+    "json": {
+      "action": "look_at_camera",
+      "target": "joseba",
+      "emotion": "nervous",
+      "speech": "Pero que no he pagado yo nada, tío."
+    },
+    "latency_s": 1.31
+  },
+  {
+    "turn": 3,
+    "speaker": "joseba",
+    "think": "Ya está bien, ahora viene lo peor. Le pego un golpe directo para que se dé cuenta de lo que ha hecho.",
+    "json": {
+      "action": "check_phone",
+      "target": "movil",
+      "emotion": "deadpan",
+      "speech": "Ah, sí, pero estos son tus datos, ¿no?"
+    },
+    "latency_s": 2.19
+  },
+  {
+    "turn": 4,
+    "speaker": "borja",
+    "think": "No puedo creer que me haya cargado esa pasta, me siento pillado.",
+    "json": {},
+    "latency_s": 2.53
+  },
+  {
+    "turn": 5,
+    "speaker": "joseba",
+    "think": "Le pongo la guinda al pastel, le doy un toque final.",
+    "json": {
+      "action": "read",
+      "target": "borja",
+      "emotion": "smug",
+      "speech": "Vamos a ver, Borja, tú has estado ahorrándote los 50 para irte de viaje y te has gastado todo en comida."
+    },
+    "latency_s": 2.41
+  },
+  {
+    "turn": 6,
+    "speaker": "borja",
+    "think": "No puedo creer que me haya pillado así. ¿Por qué coño me ha dicho eso?",
+    "json": {
+      "action": "sit",
+      "target": "room",
+      "emotion": "confused",
+      "speech": "¿Qué? Pero cómo va a saber que he gastado mi dinero en comida?"
+    },
+    "latency_s": 1.93
+  },
+  {
+    "turn": 7,
+    "speaker": "joseba",
+    "think": "Le echo la culpa al dinero, aunque sea un poco.",
+    "json": {
+      "action": "gesticulate",
+      "target": "borja",
+      "emotion": "smug",
+      "speech": "¡A ver! Pues si llevas tres meses comprándote comida todos los días, tío, pues claro que te has gastado todo."
+    },
+    "latency_s": 2.26
+  },
+  {
+    "turn": 8,
+    "speaker": "borja",
+    "think": "Tengo que hacerme pasar por inocente aunque me haya engañado.",
+    "json": {
+      "action": "point_at",
+      "target": "joseba",
+      "emotion": "smug",
+      "speech": "Yo no he gastado mi dinero en comida, Joseba, porque yo no como comida."
+    },
+    "latency_s": 2.06
+  },
+  {
+    "turn": 9,
+    "speaker": "joseba",
+    "think": "Se da cuenta de que se ha liado y quiere salirse con la guadaña.",
+    "json": {
+      "action": "walk_to",
+      "target": "puerta",
+      "emotion": "nervous",
+      "speech": "Joder, joder, joder. Esto me tiene que costar 60 euros más, ¿no?"
+    },
+    "latency_s": 2.43
+  },
+  {
+    "turn": 10,
+    "speaker": "borja",
+    "think": "No puedo creer que me haya pillado así, pero tampoco tengo tiempo para explicaciones.",
+    "json": {
+      "action": "stand",
+      "target": "room",
+      "emotion": "annoyed",
+      "speech": "Bueno, vamos a ver, Joseba, no hace falta que pagues por mí, por favor."
+    },
+    "latency_s": 2.31
+  },
+  {
+    "turn": 11,
+    "speaker": "joseba",
+    "think": "Lo único que quiero es evitar que se vaya a la tumba con 120 euros de deuda. Le echo agua fría, pero no le digo nada directamente. Espero que se dé cuenta de que está haciendo tonterías.",
+    "json": {
+      "action": "sigh",
+      "target": "room",
+      "emotion": "tired",
+      "speech": "Tú tampoco quieres ir a la tumba con 120 euros de deuda, ¿verdad?"
+    },
+    "latency_s": 3.46
+  },
+  {
+    "turn": 12,
+    "speaker": "borja",
+    "think": "Le estoy dando tiempo para meterse en más problemas.",
+    "json": {
+      "action": "drink",
+      "target": "coffee",
+      "emotion": "tired",
+      "speech": "Que ya verás, Joseba, que algún día vas a salir ganando."
+    },
+    "latency_s": 1.79
+  },
+  {
+    "turn": 13,
+    "speaker": "joseba",
+    "think": "Esperaba que se diera cuenta, pero parece que sigue metido hasta el fondo.",
+    "json": {
+      "action": "drink",
+      "target": "nevera",
+      "emotion": "deadpan",
+      "speech": "Sí, sí, así, pero ahora mismo..."
+    },
+    "latency_s": 2.01
+  },
+  {
+    "turn": 14,
+    "speaker": "borja",
+    "think": "No puedo seguir mintiéndole, pero tampoco quiero admitirlo. Ahora viene el momento donde las cosas se complican, mejor hacerlo rápido.",
+    "json": {
+      "action": "open_fridge",
+      "target": "room",
+      "emotion": "nervous",
+      "speech": "Hombre, bueno, ya tenemos la cuenta abonada, ¿eh? Toma, toma, toma, Joseba, aquí está la tarjeta."
+    },
+    "latency_s": 3.43
+  },
+  {
+    "turn": 15,
+    "speaker": "joseba",
+    "think": "Esperaba alguna respuesta inteligente, pero solo ha sido un planazo. Le recuerdo quién fue el responsable, aunque sea con tacto.",
+    "json": {
+      "action": "open_fridge",
+      "target": "nevera",
+      "emotion": "deadpan",
+      "speech": "La verdad es que me parece muy bien, Joseba, que has estado ahorrándote y que te has quedado con un buen número de euros."
+    },
+    "latency_s": 3.14
+  },
+  {
+    "turn": 16,
+    "speaker": "borja",
+    "think": "",
+    "json": {
+      "action": "point_at",
+      "target": "joseba",
+      "emotion": "smug",
+      "speech": "Mira, que si quieres, voy yo hoy mismo al banco a pagar esa parte, que te hago un favor, Joseba."
+    },
+    "latency_s": 1.78
+  }
+]

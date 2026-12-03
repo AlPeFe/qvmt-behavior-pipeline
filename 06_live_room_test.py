@@ -35,13 +35,28 @@ def parse_reply(raw: str):
     m_think = re.search(r"<think>(.*?)</think>", raw, flags=re.DOTALL)
     think = m_think.group(1).strip() if m_think else ""
     after = raw[m_think.end():].strip() if m_think else raw.strip()
-    m_js = re.search(r"\{.*\}", after, flags=re.DOTALL)
+    after = re.sub(r"<think>.*?</think>", "", after, flags=re.DOTALL).strip()
     payload = {}
+    m_js = re.search(r"\{.*", after, flags=re.DOTALL)
     if m_js:
-        try:
-            payload = json.loads(m_js.group(0))
-        except Exception:
-            pass
+        cand = m_js.group(0).strip()
+        # Try direct parse, then auto-close missing '}' or trailing quote+brace
+        for attempt in (cand, cand + "}", cand + '"}'):
+            try:
+                payload = json.loads(attempt)
+                break
+            except Exception:
+                continue
+    if not payload:
+        # Regex fallback so raw <think> NEVER leaks into speech
+        ms = re.search(r'"speech"\s*:\s*"([^"]+)', after)
+        ma = re.search(r'"action"\s*:\s*"([^"]+)"', after)
+        me = re.search(r'"emotion"\s*:\s*"([^"]+)"', after)
+        payload = {
+            "action": ma.group(1) if ma else "sit",
+            "emotion": me.group(1) if me else "neutral",
+            "speech": ms.group(1).strip() if ms else after.replace("{", "").replace("}", "").strip(),
+        }
     return think, payload
 
 
@@ -57,7 +72,8 @@ def generate_turn(model, tokenizer, adapter: str, messages: list[dict]):
             do_sample=True,
             temperature=0.7,
             top_p=0.9,
-            repetition_penalty=1.1,
+            repetition_penalty=1.15,
+            no_repeat_ngram_size=3,
             pad_token_id=tokenizer.eos_token_id,
         )
     dt = time.time() - t0
